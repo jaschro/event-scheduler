@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T05:31:40+00:00",
+ "generated_at": "2026-12-21T20:06:34+00:00",
  "window": {
   "start": "2026-12-21",
   "days": 14
@@ -143,27 +143,6 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-11T04:14:07+00:00",
    "city": "nyc"
-  },
-  {
-   "id": "6f843ecf95cd2f99",
-   "title": "Moonlighter FabLab: Homeschool STEAM Sessions - 2026-2027",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-21T10:30:00-05:00",
-   "end": "2026-12-21T12:30:00-05:00",
-   "all_day": false,
-   "description": "Supplement your homeschooling with quality project-based learning activities that introduce STEAM concepts for students ages 7-12.\n\nStudents will explore STEAM concepts, work on guided projects, share their progress, and learn how to reflect and document their work like real makers.\nStudents may bring a small snack for our short break periods; however, full lunches should not be brought to class.\nPrice: $425\nFormat: 6 sessions per package, once a week on Mondays (excluding holidays)\nTime: 10:30 AM – 1:30 PM\nFall Package 1 – (6 Sessions)\nSept 14, Sept 21, Sept 28, Oct 5, Oct 12, Oct 19\nFall…",
-   "url": "https://events.miamibeachfl.gov/event/homeschool-steam-sessions-2026-2027/2026-12-21/",
-   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
   },
   {
    "id": "afd124c6530ab22e",
@@ -2205,6 +2184,27 @@
    "city": "nyc"
   },
   {
+   "id": "3ba375689d631779",
+   "title": "Live On Lincoln Road: Rey Rodriguez Band",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2026-12-26T19:00:00-05:00",
+   "end": "2026-12-26T21:00:00-05:00",
+   "all_day": false,
+   "description": "Experience Rey Rodríguez live on Lincoln Road with a vibrant blend of Son Cubano, Blues & Rock at the Euclid Folly on Dec. 26 from 7–9 PM!\n\nGrab your friends and join us for a night of live music under the stars on Lincoln Road!\nRey Rodríguez brings Son Cubano, blues, and rock to the Euclid Folly for an outdoor concert filled with soulful guitar, irresistible rhythms, and plenty of energy.\nBring your own chairs, blankets, and favorite food and drinks, and make yourself comfortable for an evening of music and good company. Whether you’re ready to dance or kick back and enjoy the show, there’s…",
+   "url": "https://events.miamibeachfl.gov/event/live-on-lincoln-road-rey-rodriguez-band/",
+   "location": "Euclid Oval, 660 Lincoln Road, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T20:06:34+00:00",
+   "city": "miami"
+  },
+  {
    "id": "0ba0c93394dd0c73",
    "title": "The Debut",
    "venue": "Coral Gables Art Cinema",
@@ -3611,6 +3611,27 @@
    "source": "gables-cinema",
    "also_listed_by": [],
    "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "93ddd9ddb7f7cd29",
+   "title": "The Debut",
+   "venue": "Coral Gables Art Cinema",
+   "kind": "film",
+   "start": "2026-12-31T15:00:00-05:00",
+   "end": "2026-12-31T17:30:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://gablescinema.com/calendar/",
+   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "gables-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T20:06:34+00:00",
    "city": "miami"
   },
   {
