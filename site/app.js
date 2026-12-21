@@ -170,7 +170,11 @@
         let last = e ? e.date : s.date;
         if (e && e.min === 0 && last > s.date) last = addDays(e.date, -1);
         for (let d = s.date; d <= last; d = addDays(d, 1)) {
-          if (inRange(d)) slot(d).allDay.push({ ev });
+          if (!inRange(d)) continue;
+          // One chip per title per venue per day, even if a feed repeats a series.
+          const strip = slot(d).allDay;
+          if (ev.source && strip.some((p) => p.ev.source === ev.source && p.ev.title === ev.title)) continue;
+          strip.push({ ev });
         }
         continue;
       }
