@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T17:08:07+00:00",
+ "generated_at": "2026-12-21T05:31:40+00:00",
  "window": {
-  "start": "2026-12-17",
+  "start": "2026-12-21",
   "days": 14
  },
  "cities": [
@@ -82,2316 +82,6 @@
    "city": "nyc"
   },
   {
-   "id": "5231cd641d523310",
-   "title": "Between Tides in Collins Park",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-16T15:00:00-05:00",
-   "end": "2027-01-03T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-16/",
-   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "aec1e77b5038a18f",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-17T12:00:00-05:00",
-   "end": "2026-12-17T17:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Beren)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATV\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "0e756013cf3caf7f",
-   "title": "SGC Ambassador Drop-In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-17T12:00:00-05:00",
-   "end": "2026-12-17T18:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFAVB\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "586765dc0da2b605",
-   "title": "Grand Central Terminal",
-   "venue": "Municipal Art Society of New York",
-   "kind": "talks",
-   "start": "2026-12-17T12:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.mas.org/events/grand-central-terminal-12-17-26/",
-   "location": null,
-   "price": {
-    "free": false,
-    "min": 15.0,
-    "text": "Member: $15 | Non-member: $25"
-   },
-   "source": "nyc-mas",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "3b11028d3b9f4eae",
-   "title": "Between Tides in Collins Park",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-17T15:00:00-05:00",
-   "end": "2027-01-04T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-17/",
-   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "6c68e7587b97dc14",
-   "title": "Miami Art Passport | Miami Art Week",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-17T15:00:00-05:00",
-   "end": "2026-12-17T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-17/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "5bfabe66be8f7b29",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-17T15:00:00-05:00",
-   "end": "2026-12-17T17:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "cee440149705ee23",
-   "title": "The Shop Holiday Pop Up",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-17T15:00:00-05:00",
-   "end": "2026-12-17T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/the-shop-holiday-pop-up/2026-12-17/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7ad39d185cab1358",
-   "title": "Discuss a Novel Written by Nobel Prize-Nominated Writer",
-   "venue": "Club Free Time",
-   "kind": "talks",
-   "start": "2026-12-17T16:30:00-05:00",
-   "end": "2026-12-17T17:30:00-05:00",
-   "all_day": false,
-   "description": "Read and discuss The Temple of Dawn by Yukio Mishima.Book synopsis: The lawyer Honda visits Thailand on a business trip and encounters a young girl whom he believes to be his schoolfriend's second reincarnation.",
-   "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talks-lectures",
-   "location": "New York City ( NYC ), New York, NY",
-   "price": {
-    "free": true,
-    "min": 0.0,
-    "text": "Free"
-   },
-   "source": "nyc-club-free-time",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "9e32a81cfa06303a",
-   "title": "Health Tech Flock + Cycore Meetup",
-   "venue": "Refresh Miami",
-   "kind": "tech",
-   "start": "2026-12-17T17:30:00-05:00",
-   "end": "2026-12-17T19:30:00-05:00",
-   "all_day": false,
-   "description": "​Miami’s go-to monthly happy hour for healthcare and health tech founders, clinicians, operators, investors, and everyone in between. Come hang out, meet new people, and connect with the community.\nCo-hosted by Cycore\n​Cycore is a cybersecurity and compliance partner for AI and SaaS companies in health and life-sciences. We help clear the security, privacy, quality, and AI-governance requirements (SOC 2, ISO 27001, HIPAA, HITRUST, GxP, 21 CFR Part 11) that healthcare, pharma, and biotech buyers expect, so they can close deals faster instead of stalling in reviews.\n​cycoresecure.com",
-   "url": "https://refreshmiami.com/event/health-tech-flock-cycore-meetup/",
-   "location": "Rum Room Restaurant & Venu, 2100 Washington Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "refresh-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "eacdb6a927a59c05",
-   "title": "Deco After Dark Walking Tour",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-17T18:00:00-05:00",
-   "end": "2026-12-17T20:00:00-05:00",
-   "all_day": false,
-   "description": "Join guide Ileana Muñiz and the Miami Design Preservation League for the Deco After Dark Walking Tour on Thursday, December 17, during the Miami Beach Culture Crawl. Take an evening stroll through the Art Deco District and discover how the buildings along Ocean Drive change as daylight fades and the lights come on.",
-   "url": "https://events.miamibeachfl.gov/event/deco-after-dark-walking-tour/",
-   "location": "Miami Design Preservation League, 1001 Ocean Drive, Miami Beach, FL, 33139-1819, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7bd1c74bc02042df",
-   "title": "Design Work in the City",
-   "venue": "Van Alen Institute",
-   "kind": "talks",
-   "start": "2026-12-17T18:00:00-05:00",
-   "end": "2026-12-17T20:00:00-05:00",
-   "all_day": false,
-   "description": "Built environment professionals are invited to hear from and share their thoughts with Commissioner Diya Vij of the NYC Department of Cultural Affairs.",
-   "url": "https://www.vanalen.org/events/design-work-in-the-city/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-van-alen",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "2467f212db9db565",
-   "title": "Design Work in the City: A Listening Session with the Department of Cultural Affairs",
-   "venue": "Architectural League of New York",
-   "kind": "talks",
-   "start": "2026-12-17T18:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://archleague.org/event/design-work-in-the-city/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-arch-league",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "756f113d66f1e63d",
-   "title": "Lincoln Road Art Walk",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-17T18:00:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "Galleries, artist meet-and-greets and public sculpture turn Lincoln Road into a self-guided evening of art and cultural programming.\nParticipating galleries include:\n\nOolite Arts\nFIU Miami Beach Urban Studios\nAvant Gallery, LUMAS\nLIK Gallery\nRomero Britto\nKUSH Fine Art\nGalleria Ca’ d’Oro\nIRIS Galerie\nAlex Turco\n\nGalleries may present new exhibitions, artist appearances, giveaways and other special programming throughout the evening.\nPublic artworks along the promenade include Dan Graham’s Morris, Gana’s Chocolate Girl and Gillie and Marc’s wildlife-themed sculpture The Wild Couch Party, which…",
-   "url": "https://events.miamibeachfl.gov/event/lincoln-road-art-walk/2026-12-17/",
-   "location": "1100 Lincoln Road, Miami Beach, FL, 1100 Lincoln Road,, Miami Beach, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "335dee0fb3e00f86",
-   "title": "Miami AI Hub - Generative Gatherings December",
-   "venue": "Miami AI Hub",
-   "kind": "tech",
-   "start": "2026-12-17T18:00:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/gftwkfc9\n\nAddress:\n2750 NW 3rd Ave\nMiami, FL\nUnited States\n\nHosted by eMerge Americas & Burhan Sebin",
-   "url": "https://luma.com/gftwkfc9",
-   "location": "2750 NW 3rd Ave, Miami, FL 33127, USA",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miami-ai-hub",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "326e5e67380a05e1",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-17T18:00:00-05:00",
-   "end": "2026-12-17T20:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "3cee055a8d826ae3",
-   "title": "The Bass Third Thursdays: Rhythm to Trace - From Body to Visual Form with Yanira Collado",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-17T18:00:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "Join multidisciplinary artist Yanira Collado for an experiential workshop that explores how physical rhythm and sound translate directly into visual mark-making. Through guided movement and connection exercises, participants will channel kinetic energy into continuous line drawings. With line and rhythm as a foundation, participants are then invited to develop their very own mixed-media and abstract artworks.",
-   "url": "https://events.miamibeachfl.gov/event/the-bass-third-thursdays-rhythm-to-trace-from-body-to-visual-form-with-yanira-collado/",
-   "location": "The Bass Museum of Art, 2100 Collins Avenue, Miami Beach, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "276568151efdab31",
-   "title": "The Wolfsonian Miami Beach Culture Crawl | Free Guided Tour",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-17T18:00:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "For December’s Culture Crawl, learn more about The Wolfsonian’s current exhibitions during a free guided tour starting at 6:15pm, and stay after to celebrate the season at our members’ Holiday Party at 7pm.",
-   "url": "https://events.miamibeachfl.gov/event/the-wolfsonian-miami-beach-culture-crawl-free-guided-tour/",
-   "location": "The Wolfsonian–FIU, 1001 Washington Avenue, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "a59b0ba91e8223b9",
-   "title": "hack night v0.199 - South Beach",
-   "venue": "Hello Miami",
-   "kind": "tech",
-   "start": "2026-12-17T18:30:00-05:00",
-   "end": "2026-12-18T00:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/hello-84jf\n\nAddress:\nMoonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach\n\nHosted by Alie Gonzalez-Guyon & 3 others",
-   "url": "https://luma.com/hello-84jf",
-   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "hello-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ec547d059dfa7f29",
-   "title": "The #iWill Holiday Soirée, JAZZ · WINE · GRATITUDE · SIP & SHOP",
-   "venue": "Refresh Miami",
-   "kind": "tech",
-   "start": "2026-12-17T18:30:00-05:00",
-   "end": "2026-12-17T20:00:00-05:00",
-   "all_day": false,
-   "description": "THE #iWILL HOLIDAY SOIRÉE\nFeaturing Live Jazz, Wine Tasting & Our Signature #iWill Gratitude Empowerment Circles\nHosted by International Women in Leadership\nFounder: Regina Batista\nMore Than a Holiday Party. A Celebration of Our Movement!\nThis year, #iWill became a global sisterhood. Women in Miami and around the world showed up, rose, and led. Before 2026 closes, we are gathering in one beautiful room at Cabana Chic on Miracle Mile to celebrate who we are, how far we have come, and who we are about to become, with live jazz by Kimona, curated wines, and the women who make this movement what…",
-   "url": "https://refreshmiami.com/event/the-iwill-holiday-soiree-jazz-%c2%b7-wine-%c2%b7-gratitude-%c2%b7-sip-shop/",
-   "location": "LOCATION: CABANA CHIC 290 Miracle Mile, Coral Gables, FL 33134, 290 Miracle Mile, Coral Gables, FL, 33137, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "refresh-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "c63d6d442806c0bd",
-   "title": "El Carajo X Mirafiore Wine Dinner 3rd Night",
-   "venue": "El Carajo",
-   "kind": "food and wine",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "Experience the elegance of Piedmont with a five-course Mirafiore wine dinner featuring Barolo, Nebbiolo, and expertly paired cuisine.",
-   "url": "https://www.eventbrite.com/e/el-carajo-x-mirafiore-wine-dinner-3rd-night-tickets-2005304025321",
-   "location": "El Carajo International Tapas & Wines, 2465 SW 17th Avenue, Miami, FL 33145",
-   "price": {
-    "free": false,
-    "min": 127.57,
-    "text": "127.57 USD (sold out)"
-   },
-   "source": "el-carajo",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "982137e98dee518b",
-   "title": "I PLAY ROCKY",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T21:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051511~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/i-play-rocky",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "10daf2151c60e0da",
-   "title": "Mr. Pauer & Friends Presented By Rhythm Foundation",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T22:00:00-05:00",
-   "all_day": false,
-   "description": "Mr. Pauer is a Miami-based Venezuelan DJ, producer, and whose music maps the percussion traditions of the Afro-Latin diaspora into forward-thinking electronic music. Nominated twice for Latin Grammys (Best Latin Electronic Performance and Best Alternative Album), he is the originator of Electrópico, a fusion of Afro House, Latin House, Caribbean rhythms, and global beats built on a lifelong obsession with rhythm. On stage, he delivers a hybrid DJ and live percussion set where drum machines, ancestral instruments, and electronic production collide into one rhythm-driven experience.\nShop…",
-   "url": "https://events.miamibeachfl.gov/event/mr-pauer-friends-presented-by-rhythm-foundation/",
-   "location": "Miami Beach Bandshell, 7275 Collins Avenue, Miami Beach, 33141, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "b47808ca8a31c7a4",
-   "title": "New Miami Girls - Holiday Dinner",
-   "venue": "Luma Miami",
-   "kind": "community",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/nmgholiday\n\nAddress:\nCheck event page for more details.\n\nCome celebrate the holidays with your New Miami Girls family. This is an intimate dinner for women who want to close out the year with a bit more warmth while making new connections.\nFor one night, we're gathering at Boûlan Miami in Wynwood for good food, good wine, and the cozy holiday feeling this city never gives us.\nOn the menu is a three-course prix fixe dinner by Boûlan Miami, and it's a lasagna night (because nothing says cozy holiday like housemade lasagna).\nThe menu:\nStarter…",
-   "url": "https://luma.com/nmgholiday",
-   "location": "https://luma.com/event/evt-QqyaSaceedI8LPu",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "luma-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "889bae4e37209367",
-   "title": "Now You See Me Live!",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T22:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Now You See Me Live!\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFBBL\n\nNow you see me live!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Off Campus",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "af02b38f3514f6b1",
-   "title": "The Social Point Backgammon Club: Jingle Gammon, A Holiday Party",
-   "venue": "Luma Miami",
-   "kind": "community",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T22:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/1gdqgxhq\n\nAddress:\nLauderAle Brewery\nFort Lauderdale, FL\nUnited States\n\n🎄🎲 The Social Point Backgammon Club presents:\nJINGLE GAMMON\nA holiday backgammon night\n\n📅 Thursday, Dec 17 • 7–10 PM\n📍 LauderAle\n☔ Rain or shine\nDRESS CODE: Festive pajamas encouraged!\n\n🎁 WHAT’S ON THE AGENDA\n• Cozy, festive atmosphere\n• Easy games that make it simple to meet people with prizes\n• Gift for every attendee! (First 28)\n• All levels welcome (yes — we’ll teach you)\nNo pressure. No buy-ins. Just good energy and good games.\n\n🎄 THE CHRISTMAS LADDER\nQuick matches…",
-   "url": "https://luma.com/1gdqgxhq",
-   "location": "LauderAle Brewery, 3305 SE 14th Ave, Fort Lauderdale, FL 33316, USA",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "luma-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "aa9debb635a5e834",
-   "title": "Thursday Night Torah Programming",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T22:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Thursday Night Torah Programming\nOrganization: STUDENT LIFE\nSubmitter Name: Fine, Azriel\nSubmitter Email: azriel.fine@yu.edu\nEvent Locator: 2026-ABDRSK\n\nThursday Night Torah Programming",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Lea and Leon Eisenberg Beit Midrash",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "eea6f4efdd7cb6f9",
-   "title": "Art Exhibition Opening - Lightfall by Art World for Israel",
-   "venue": "Miami Beach JCC",
-   "kind": "community",
-   "start": "2026-12-17T19:30:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://mbjcc.org/events/art-exhibition-opening-lightfall-by-art-world-for-israel",
-   "location": "Miami Beach JCC, 4221 Pine Tree Dr, Miami Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "mbjcc",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "551b7ec018c992cd",
-   "title": "Bone Marrow and Stem Cell Advocacy Netw",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-17T19:30:00-05:00",
-   "end": "2026-12-17T22:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Bone Marrow and Stem Cell Advocacy Network Swabbing\nOrganization: STUDENT LIFE\nSubmitter Name: Felder Sugarman, Stephanie\nSubmitter Email: stephanie.sugarman@yu.edu\nEvent Locator: 2026-ABFBGD\n\nRegistering game attendees into the national bone marrow registries in collaboration with the Gif t of Life Marrow Registry.",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "a0a92ec98db13d0f",
-   "title": "Exploring the DNA of Data",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-17T19:30:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Exploring the DNA of Data: A Bioinformatics Discussion\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAQL\n\nThis event will be a zoom speaker on 12/17/26. He will be providing a lecture+demo of biomolecular databases and their applications in research",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Online Event",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "bedb9a6d3cda0d51",
-   "title": "Lightfall - Opening Reception Art Exhibition",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-17T19:30:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "The Schwartz-Jacobs Family presents the opening reception of the art exhibition, Lightfall Thursday, December 17 at 7:30 PM, curated by Art World for Israel’s Rachel Klinghoffer and Ariel Penzer.",
-   "url": "https://events.miamibeachfl.gov/event/lightfall-opening-reception-art-exhibition/",
-   "location": "Jewish Community Center (JCC), 4221 Pine Tree Drive, Miami Beach, FL, 33140, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "6bc9605c21ab541f",
-   "title": "Live Onstage Conversation with Notable Figures in Hip-Hop",
-   "venue": "Club Free Time",
-   "kind": "talks",
-   "start": "2026-12-17T19:30:00-05:00",
-   "end": "2026-12-17T21:00:00-05:00",
-   "all_day": false,
-   "description": "Launched in the early 1990s by visionary founders Danny Castro and Anthony Marshall, Lyricist Lounge has blossomed from humble beginnings as an open mic series in the Lower East Side to its current status as an internationally acknowledged Hip-Hop brand. In celebration of Lyricist Lounge's 35th anniversary of events that unify music, fashion, film, visual art, and television, the Origin Stories series brings a live onstage conversation with notable figures in Hip-Hop. Past Origin Stories subjects have included Roxanne Shante, Talib Kweli, and Ghostface Killah; all artists whose work has…",
-   "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talks-lectures",
-   "location": "New York City ( NYC ), New York, NY",
-   "price": {
-    "free": true,
-    "min": 0.0,
-    "text": "Free"
-   },
-   "source": "nyc-club-free-time",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "ec1a07a2def09074",
-   "title": "Mostly Mozart: A Winter Journey",
-   "venue": "Center for Jewish History",
-   "kind": "talks",
-   "start": "2026-12-17T19:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://programs.cjh.org/event/blavatnik-chamber-music-series-2026-12-17",
-   "location": "Center for Jewish History, 15 W 16th St, New York",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-cjh",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "ddd304d705123248",
-   "title": "Mr. Pauer & Friends",
-   "venue": "Miami Beach Bandshell",
-   "kind": "music",
-   "start": "2026-12-17T20:00:00-05:00",
-   "end": "2026-12-17T22:00:00-05:00",
-   "all_day": false,
-   "description": "Celebrate the holidays with Electrópico Pioneer Mr. Pauer & Friends at North Beach Social, the free monthly meet up for a music loving community!",
-   "url": "https://miamibeachbandshell.com/event/mr-pauer-friends/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "bandshell",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-04T07:18:43+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "6644ee30bd905be3",
-   "title": "Rhythm to Trace: From Body to Visual Form with Yanira Collado",
-   "venue": "The Bass",
-   "kind": "architecture",
-   "start": "2026-12-17T21:00:00-05:00",
-   "end": "2026-12-18T00:00:00-05:00",
-   "all_day": false,
-   "description": "ARTIST BIO\nYanira Collado (b. Brooklyn, New York,1975) is a multimedia artist working with site-specific installations that encompass audio, sculpture, photography and collage. Collado’s practice is a meditation on the toponymy of materials and architecture, centering on the process of restoration, healing, and reconciliation.\nArt Residencies and fellowships include the Mississippi Museum of Art, Residency, Jackson Mississippi, 2023-2024, Art Pace Artist Residency, San Antonio, Texas, 2022 and the Joan Mitchell Art Residency, New Orleans 2023. Yanira Collado was awarded the 2026 Sauer Artist…",
-   "url": "https://thebass.org/event/third-thursdays-hosted-by-commissioner/",
-   "location": "The Bass, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ecb5fde78fdf13d7",
-   "title": "Spatial Sound and Ambisonics | A Four-Workshop Series",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-17T21:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/spatial-sound-and-ambisonics-a-four-workshop-series-5/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "a6a96a4d5b6ea153",
-   "title": "THE GALLERIST",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-17T21:15:00-05:00",
-   "end": "2026-12-17T23:45:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1050021~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/the-gallerist",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "8e2bee0cb6796a6c",
-   "title": "Peter London Global Dance Company: Miami Wild Fire",
-   "venue": "Arsht Center",
-   "kind": "stage",
-   "start": "2026-12-18T00:00:00-05:00",
-   "end": "2026-12-19T00:00:00-05:00",
-   "all_day": true,
-   "description": "New choreography, jazz collaborations and Caribbean-inflected contemporary dance come together in a 15th-anniversary program by Miami’s Peter London Global Dance Company. Presented Friday, December 18 and Saturday, December 19 as part of the Arsht Center’s Dance at Arsht series, Miami Wild Fire features guest artists Jamar Roberts, Nicole Henry and Lloyd Knight alongside company dancers and alumni.\n\nThe program includes a world premiere by Roberts set to a score by pianist and composer Jason Moran, while Martha Graham Dance Company principal dancer Lloyd Knight performs Deeply Rooted to music…",
-   "url": "https://www.miamiandbeaches.com/event/peter-london-global-dance-company-miami-wild-fire/43209",
-   "location": "Adrienne Arsht Center for the Performing Arts of Miami-Dade County, 1300 Biscayne Blvd., Miami, FL",
-   "price": {
-    "free": false,
-    "min": 58.5,
-    "text": "$58.5"
-   },
-   "source": "arsht",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "76464c51a4048b61",
-   "title": "STEM Designation Professional Learning Experience",
-   "venue": "Frost Science",
-   "kind": "tech",
-   "start": "2026-12-18T09:00:00-05:00",
-   "end": "2026-12-18T12:00:00-05:00",
-   "all_day": false,
-   "description": "M-DCPS STEM Designation for 3rd–5th Grade Classrooms",
-   "url": "https://www.frostscience.org/event/stem-designation-professional-learning-experience/",
-   "location": "Phillip and Patricia Frost Museum of Science, 1101 Biscayne Blvd, Miami, FL, 33132, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "frost-science",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "bb3a77181069d044",
-   "title": "PLAN/33: A Conversation with Iván Navarro and Vinyl Listening Session",
-   "venue": "ICA Miami",
-   "kind": "art",
-   "start": "2026-12-18T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "Join artist Iván Navarro at ICA Miami for a vinyl listening session presented with Hueso Records and ISLAA, celebrating recovered Latin American music and art.",
-   "url": "https://icamiami.org/calendar/plan-33-a-conversation-with-ivan-navarro-and-vinyl-listening-session/",
-   "location": "Institute of Contemporary Art, Miami, 61 NE 41st Street, Miami, FL",
-   "price": {
-    "free": true,
-    "min": 0.0,
-    "text": "Free"
-   },
-   "source": "ica-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7003f3277f8df65c",
-   "title": "James McNeill Whistler",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-18T12:00:00-05:00",
-   "end": "2026-12-18T14:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "3191b7dbf1247546",
-   "title": "STEM Designation Professional Learning Experience",
-   "venue": "Frost Science",
-   "kind": "tech",
-   "start": "2026-12-18T13:00:00-05:00",
-   "end": "2026-12-18T16:00:00-05:00",
-   "all_day": false,
-   "description": "M-DCPS STEM Designation for 3rd–5th Grade Classrooms",
-   "url": "https://www.frostscience.org/event/stem-designation-professional-learning-experience-2/",
-   "location": "Phillip and Patricia Frost Museum of Science, 1101 Biscayne Blvd, Miami, FL, 33132, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "frost-science",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "3edc8ce683eb1942",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-18T14:15:00-05:00",
-   "end": "2026-12-18T16:45:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "c90f4030d793fd4b",
-   "title": "Between Tides in Collins Park",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-18T15:00:00-05:00",
-   "end": "2027-01-05T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-18/",
-   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "5a875b40b8177454",
-   "title": "Miami Art Passport | Miami Art Week",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-18T15:00:00-05:00",
-   "end": "2026-12-18T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-18/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ff3063d10cc226c3",
-   "title": "The Shop Holiday Pop Up",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-18T15:00:00-05:00",
-   "end": "2026-12-18T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/the-shop-holiday-pop-up/2026-12-18/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "01a849a89a5be45e",
-   "title": "The Friend's House is Here",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-18T17:30:00-05:00",
-   "end": "2026-12-18T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "055d2ed4e8625b0b",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-18T18:00:00-05:00",
-   "end": "2026-12-18T20:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "3499d7181bc3c870",
-   "title": "Accessible Presentation on Global Financial Markets",
-   "venue": "Club Free Time",
-   "kind": "talks",
-   "start": "2026-12-18T18:30:00-05:00",
-   "end": "2026-12-18T20:00:00-05:00",
-   "all_day": false,
-   "description": "Andy Morton, Head of Markets at Citi, brings his extensive experience to an engaging and accessible presentation for a general audience.",
-   "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talks-lectures",
-   "location": "New York City ( NYC ), New York, NY",
-   "price": {
-    "free": true,
-    "min": 0.0,
-    "text": "Free"
-   },
-   "source": "nyc-club-free-time",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "f7e85783ba97ee01",
-   "title": "Knightcap at Andaz",
-   "venue": "Luma Miami",
-   "kind": "community",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T23:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/kxlpu6rm\n\nAddress:\nAndaz Miami Beach Resort & Spa\nMiami Beach, FL\nUnited States\n\nKnightcap is back, and we're taking over Andaz Miami Beach Resort & Spa!\nFind us at their private Olazul House from the 1930s, located at the back of the hotel by the pools.\nWe're ending the year on a festive note; can't wait to see you all.\nEight by eight 'til late.\n\nHosted by Knightcap Chess Club, Ian S & Marcos M",
-   "url": "https://luma.com/kxlpu6rm",
-   "location": "Andaz Miami Beach Resort & Spa, 4041 Collins Ave, Miami Beach, FL 33140, USA",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "luma-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ebfe3aa9e47a5a02",
-   "title": "New York Knicks at Washington Wizards",
-   "venue": "New York Knicks",
-   "kind": "sports",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/knicks/schedule",
-   "location": "Capital One Arena, 601 F Street NW, Washington, DC 20004",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-knicks",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "7360c918202ef019",
-   "title": "Orlando Magic at Brooklyn Nets",
-   "venue": "Brooklyn Nets",
-   "kind": "sports",
-   "start": "2026-12-18T19:30:00-05:00",
-   "end": "2026-12-18T22:30:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/nets/schedule",
-   "location": "Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-nets",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "89412f1f51acfb36",
-   "title": "Sounds of the Season, Presented by the City of Miami Beach",
-   "venue": "New World Center / NWS",
-   "kind": "music",
-   "start": "2026-12-18T19:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.nws.edu/tickets/concerts-and-events/2026-27-season/sounds-of-the-season-cmb/",
-   "location": "New World Center, 500 17th St, Miami Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nws",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "1d7743bd68fc0199",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-18T19:45:00-05:00",
-   "end": "2026-12-18T22:15:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "6b5b9810aa7a46f8",
-   "title": "LA Clippers at Miami Heat",
-   "venue": "Miami Heat",
-   "kind": "sports",
-   "start": "2026-12-18T20:00:00-05:00",
-   "end": "2026-12-18T23:00:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/heat/schedule",
-   "location": "Kaseya Center, 601 Biscayne Blvd, Miami, FL 33132",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miami-heat",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "9cb1e08311c0c94d",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-18T21:00:00-05:00",
-   "end": "2026-12-18T23:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "454f1f24e5069d4c",
-   "title": "Hundreds of Beavers",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-18T23:00:00-05:00",
-   "end": "2026-12-19T01:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "339fcd164d538091",
-   "title": "Arsht Center Docent Tours",
-   "venue": "Arsht Center",
-   "kind": "architecture",
-   "start": "2026-12-19T00:00:00-05:00",
-   "end": "2027-09-18T00:00:00-04:00",
-   "all_day": true,
-   "description": "Free docent-led walking tours offer a behind-the-scenes look at the Adrienne Arsht Center’s architecture, public art and cultural history in Downtown Miami. Offered Mondays and Saturdays at noon, the approximately 90-minute tours include views of Biscayne Bay and the Miami skyline, stories about the Center’s stages and performers and works commissioned through Miami-Dade County’s Art in Public Places program.\n\nTours depart from the lobby of the Ziff Ballet Opera House and do not require advance reservations. Spanish-language tours are offered at noon on the third Saturday of each month on the…",
-   "url": "https://www.miamiandbeaches.com/event/arsht-center-docent-tours/27038",
-   "location": "Adrienne Arsht Center for the Performing Arts of Miami-Dade County, 1300 Biscayne Blvd., Miami, FL",
-   "price": {
-    "free": true,
-    "min": 0.0,
-    "text": "Free"
-   },
-   "source": "arsht",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7ffc38ceb615ac52",
-   "title": "Just for Me: Snowy Holiday",
-   "venue": "Frost Science",
-   "kind": "tech",
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": "2026-12-19T11:30:00-05:00",
-   "all_day": false,
-   "description": "Make it snow in Miami!",
-   "url": "https://www.frostscience.org/event/just-for-me-snowy-holiday/",
-   "location": "Phillip and Patricia Frost Museum of Science, 1101 Biscayne Blvd, Miami, FL, 33132, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "frost-science",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "09ed6f48148f8176",
-   "title": "Circling Madison Square",
-   "venue": "Municipal Art Society of New York",
-   "kind": "talks",
-   "start": "2026-12-19T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.mas.org/events/circling-madison-square/",
-   "location": null,
-   "price": {
-    "free": false,
-    "min": 25.0,
-    "text": "Member: $25 | Non-member: $35"
-   },
-   "source": "nyc-mas",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "bdac7373f8201ed4",
-   "title": "Grand Central Terminal",
-   "venue": "Municipal Art Society of New York",
-   "kind": "talks",
-   "start": "2026-12-19T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.mas.org/events/grand-central-terminal-12-19-26/",
-   "location": null,
-   "price": {
-    "free": false,
-    "min": 15.0,
-    "text": "Member: $15 | Non-member: $25"
-   },
-   "source": "nyc-mas",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "6446a13e391c4f94",
-   "title": "Open Studio",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-19T12:30:00-05:00",
-   "end": "2026-12-19T16:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/open-studio/2026-12-19/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "971ba5b715637229",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-19T13:00:00-05:00",
-   "end": "2026-12-19T15:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "d28eb615b4987326",
-   "title": "James McNeill Whistler",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-19T13:15:00-05:00",
-   "end": "2026-12-19T15:45:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "bd69ccea8839852e",
-   "title": "Between Tides in Collins Park",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-19T15:00:00-05:00",
-   "end": "2027-01-06T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-19/",
-   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "658ae5130127f2a4",
-   "title": "Miami Art Passport | Miami Art Week",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-19T15:00:00-05:00",
-   "end": "2026-12-19T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-19/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "8f0d61790d05c68c",
-   "title": "The Shop Holiday Pop Up",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-19T15:00:00-05:00",
-   "end": "2026-12-19T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/the-shop-holiday-pop-up/2026-12-19/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "10f5b0006243f733",
-   "title": "The Friend's House is Here",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-19T15:15:00-05:00",
-   "end": "2026-12-19T17:45:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "b6c56dc53a300e50",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-19T15:45:00-05:00",
-   "end": "2026-12-19T18:15:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "aac40bef174ffc1b",
-   "title": "The Bass Highlight Tours",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-19T17:00:00-05:00",
-   "end": "2026-12-19T17:45:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/the-bass-highlight-tours/2026-12-19/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "113f59503834430d",
-   "title": "The Friend's House is Here",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-19T17:15:00-05:00",
-   "end": "2026-12-19T19:45:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "48bc2816d1fa6ca5",
-   "title": "City of Miami Beach Holiday Extravaganza",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-19T18:00:00-05:00",
-   "end": "2026-12-19T21:00:00-05:00",
-   "all_day": false,
-   "description": "Join the City of Miami Beach for a Holiday Extravaganza with Classical Music Concerts, Projection Mapping and Drone Shows!\n\n6:00 PM – 6:15 PM – Remarks and Pre-show\n6:15 PM – 7:00 PM – 1st MMF concert\n7:00 PM – 7:15 PM – 1st Drone show\n7:15 PM – 8:00 PM – 2nd MMF concert\n8:00 PM – 8:15 PM – 2nd Drone show\n\nThis event takes place in Lummus Park, Ocean Drive from 13-14 Streets.\nGuests are encouraged to bring their own seating, including folding chairs or blankets. Both drone shows and concerts will be identical performances.",
-   "url": "https://events.miamibeachfl.gov/event/city-of-miami-beach-holiday-extravaganza/",
-   "location": "Lummus Park – 14 Street & Ocean Drive",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "f59c65348c797cce",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-19T18:00:00-05:00",
-   "end": "2026-12-19T20:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ae30ef6a49f160d6",
-   "title": "Laser Evening",
-   "venue": "Frost Science",
-   "kind": "tech",
-   "start": "2026-12-19T19:00:00-05:00",
-   "end": "2026-12-19T23:00:00-05:00",
-   "all_day": false,
-   "description": "The Nutcracker, Holiday Magic, ABBA, and Taylor Swift",
-   "url": "https://www.frostscience.org/event/laser-evening-dec/",
-   "location": "Phillip and Patricia Frost Museum of Science, 1101 Biscayne Blvd, Miami, FL, 33132, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "frost-science",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "752010429b334f59",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-19T19:15:00-05:00",
-   "end": "2026-12-19T21:45:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "592dcbd7338391a1",
-   "title": "Matisyahu",
-   "venue": "Miami Beach Bandshell",
-   "kind": "music",
-   "start": "2026-12-19T19:30:00-05:00",
-   "end": "2026-12-19T23:00:00-05:00",
-   "all_day": false,
-   "description": "Join us for the annual Hanukkah tour from the celebrated Jewish reggae star!",
-   "url": "https://miamibeachbandshell.com/event/matisyahu/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "bandshell",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "5c0bc87f143065b5",
-   "title": "Sounds of the Season",
-   "venue": "New World Center / NWS",
-   "kind": "music",
-   "start": "2026-12-19T19:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.nws.edu/tickets/concerts-and-events/2026-27-season/sounds-of-the-season/",
-   "location": "New World Center, 500 17th St, Miami Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nws",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "fd57e812d49cd4fa",
-   "title": "WALLCAST® Concert: Sounds of the Season",
-   "venue": "New World Center / NWS",
-   "kind": "music",
-   "start": "2026-12-19T19:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.nws.edu/tickets/concerts-and-events/2026-27-season/wallcast-concerts/wallcast-concert-sounds-of-the-season/",
-   "location": "New World Center, 500 17th St, Miami Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nws",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "46120a6cc95f6849",
-   "title": "Webcast: Sounds of the Season",
-   "venue": "New World Center / NWS",
-   "kind": "music",
-   "start": "2026-12-19T19:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.nws.edu/tickets/concerts-and-events/2026-27-season/webcasts/webcast-sounds-of-the-season/",
-   "location": "New World Center, 500 17th St, Miami Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nws",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "8f2cecadca2d339a",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-19T20:45:00-05:00",
-   "end": "2026-12-19T23:15:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "412f0d1dc0df1ef4",
-   "title": "Clue",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-19T22:00:00-05:00",
-   "end": "2026-12-20T00:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7e1359adaaecd91b",
-   "title": "The Tenors: Season of Hope Tour",
-   "venue": "Arsht Center",
-   "kind": "stage",
-   "start": "2026-12-20T00:00:00-05:00",
-   "end": "2026-12-21T00:00:00-05:00",
-   "all_day": true,
-   "description": "Holiday classics, original songs and vocal harmonies come together in a seasonal concert by The Tenors at the Adrienne Arsht Center. The Tenors: Season of Hope Tour takes place Sunday, December 20, offering a program centered on Christmas music, connection and the traditions of the season.\n\nKnown for blending classical crossover, pop and contemporary vocal arrangements, The Tenors bring their signature harmonies to a holiday set that includes seasonal favorites and inspirational material. The concert is designed as a family-friendly evening of music with an emphasis on warmth, reflection and…",
-   "url": "https://www.miamiandbeaches.com/event/the-tenors-season-of-hope-tour/41184",
-   "location": "Adrienne Arsht Center for the Performing Arts of Miami-Dade County, 1300 Biscayne Blvd., Miami, FL",
-   "price": {
-    "free": false,
-    "min": 53.82,
-    "text": "$53.82"
-   },
-   "source": "arsht",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ddee0952aa71cfcc",
-   "title": "Run Santa Run Miami",
-   "venue": "Miami Beach Bandshell",
-   "kind": "music",
-   "start": "2026-12-20T07:00:00-05:00",
-   "end": "2026-12-20T11:00:00-05:00",
-   "all_day": false,
-   "description": "The holiday race series that brings the fun. Grab your Santa suit, bring your family, and make race morning something to remember. 5K, 10K, and half marathon options available. Proceeds benefit Clean Miami Beach.",
-   "url": "https://miamibeachbandshell.com/event/run-santa-run-miami/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "bandshell",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "27ce8febe52156be",
-   "title": "CORRER Y COMER",
-   "venue": "Luma Miami",
-   "kind": "community",
-   "start": "2026-12-20T09:00:00-05:00",
-   "end": "2026-12-20T13:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/sf4m8pnb\n\nAddress:\n900 S Miami Ave ste 130\nMiami, FL\nUnited States\n\nLlevo años diciéndote qué lugares tienes que probar. Esta vez quiero que vengas conmigo☺️\nEste domingo 20 de diciembre a las 9:00am nos vemos en Mary Brickell Village (900 S Miami Ave Ste 130, Miami, FL 33130) para el primer Correr y Comer👟. Haremos una ruta con mi coach y después nos sentamos a comer y a conocernos.\nSi no tienes con quien venir, no te preocupes. Ahí voy a estar yo, que ya soy tu amigo👊🏼\nEl encuentro es gratis y la comida va por mi cuenta🍕🤤\nDescarga la app de…",
-   "url": "https://luma.com/sf4m8pnb",
-   "location": "900 S Miami Ave ste 130, Miami, FL 33130, USA",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "luma-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "80066489c98d7714",
-   "title": "Lincoln Road Farmer's Market",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-20T09:00:00-05:00",
-   "end": "2026-12-20T18:00:00-05:00",
-   "all_day": false,
-   "description": "On Meridian Avenue through Washington Avenue, local vendors gather along Lincoln Road to sell fruits, vegetables, fresh-cut flowers and more. Rain or shine, guests are welcome to explore the area to find regional treasures.\nEvery Sunday at 9:00 AM – 6:00 PM on Lincoln Road.",
-   "url": "https://events.miamibeachfl.gov/event/lincoln-road-farmers-market/2026-12-20/",
-   "location": "Lenox Avenue & Lincoln Road, Miami Beach, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "c2924e561dfcca4e",
-   "title": "Open Mic Night Rehearsal",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-20T10:00:00-05:00",
-   "end": "2026-12-20T20:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Open Mic Night Rehearsal\nOrganization: STUDENT LIFE\nSubmitter Name: Isack, Deborah\nSubmitter Email: debbie.isack@yu.edu\nEvent Locator: 2026-ABFABS\n\nOpen Mic Night Rehearsal",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Schottenstein Center-Theater",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "2018fd6720c11d5f",
-   "title": "Coastal Resiliency in Lower Manhattan",
-   "venue": "Municipal Art Society of New York",
-   "kind": "talks",
-   "start": "2026-12-20T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.mas.org/events/coastal-resiliency-lower-manhattan/",
-   "location": null,
-   "price": {
-    "free": false,
-    "min": 25.0,
-    "text": "Member: $25 | Non-member: $35"
-   },
-   "source": "nyc-mas",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "b878dfb64b96f6e6",
-   "title": "James McNeill Whistler",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-20T12:00:00-05:00",
-   "end": "2026-12-20T14:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "9b25d7c24bcb8f92",
-   "title": "Open Studio",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-20T12:30:00-05:00",
-   "end": "2026-12-20T16:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/open-studio/2026-12-20/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "e5e19aa0bb2580b2",
-   "title": "Browns at 🏈 [TeamCalendar.com] Giants",
-   "venue": "New York Giants",
-   "kind": "sports",
-   "start": "2026-12-20T13:00:00-05:00",
-   "end": "2026-12-20T16:00:00-05:00",
-   "all_day": false,
-   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
-   "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
-   "location": "MetLife Stadium",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-giants",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "25d9536496d8c7d0",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-20T13:00:00-05:00",
-   "end": "2026-12-20T15:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "48222a4dd6cf62e1",
-   "title": "🏈 [TeamCalendar.com] Dolphins at Packers",
-   "venue": "Miami Dolphins",
-   "kind": "sports",
-   "start": "2026-12-20T13:00:00-05:00",
-   "end": "2026-12-20T16:00:00-05:00",
-   "all_day": false,
-   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
-   "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
-   "location": "Lambeau Field",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miami-dolphins",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "bdef5116ca29013f",
-   "title": "Remembering MTT",
-   "venue": "New World Center / NWS",
-   "kind": "music",
-   "start": "2026-12-20T14:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.nws.edu/tickets/concerts-and-events/2026-27-season/remembering-mtt/",
-   "location": "New World Center, 500 17th St, Miami Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nws",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "8411437abf0021f0",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-20T14:15:00-05:00",
-   "end": "2026-12-20T16:45:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "eb28a7d5624c4d18",
-   "title": "Between Tides in Collins Park",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-20T15:00:00-05:00",
-   "end": "2027-01-07T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-20/",
-   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "890c66d24fbfee90",
-   "title": "Miami Art Passport | Miami Art Week",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-20T15:00:00-05:00",
-   "end": "2026-12-20T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-20/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "8f170f958bd61a16",
-   "title": "The Shop Holiday Pop Up",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-20T15:00:00-05:00",
-   "end": "2026-12-20T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/the-shop-holiday-pop-up/2026-12-20/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ee65f55b5f06a326",
-   "title": "Washington Wizards at Brooklyn Nets",
-   "venue": "Brooklyn Nets",
-   "kind": "sports",
-   "start": "2026-12-20T15:00:00-05:00",
-   "end": "2026-12-20T18:00:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/nets/schedule",
-   "location": "Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-nets",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "d1cef481caa2d69b",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-20T15:45:00-05:00",
-   "end": "2026-12-20T18:15:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "24eeacf2b86bc25b",
-   "title": "🏈 [TeamCalendar.com] Jets at Cardinals",
-   "venue": "New York Jets",
-   "kind": "sports",
-   "start": "2026-12-20T16:05:00-05:00",
-   "end": "2026-12-20T19:05:00-05:00",
-   "all_day": false,
-   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
-   "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
-   "location": "State Farm Stadium",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-jets",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "7ee6644e1afd5c3c",
-   "title": "ANALOG SOUNDS LISTENING SESSION 001: VENEZUELAN SALSA",
-   "venue": "Luma Miami",
-   "kind": "community",
-   "start": "2026-12-20T17:00:00-05:00",
-   "end": "2026-12-20T20:30:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/27ampn4g\n\nAddress:\nCheck event page for more details.\n\nLISTENING SESSION 001\nVENEZUELAN SALSA: La memoria de un país salsero\nAnalog Sounds & + Salsa Q’Podcast present the first edition of a series of intimate listening sessions dedicated to music, history, and analog culture.\nFor our inaugural session, we explore Venezuelan salsa and its profound connection to the country’s cultural identity, social realities, and Afro-Caribbean heritage.\nThrough a carefully curated selection of original vinyl records, we revisit the sounds, stories, musicians…",
-   "url": "https://luma.com/27ampn4g",
-   "location": "https://luma.com/event/evt-u64nvFY78ThTuDV",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "luma-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "b65cc57eed0776ea",
-   "title": "The Friend's House is Here",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-20T17:15:00-05:00",
-   "end": "2026-12-20T19:45:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "c75cb113d168d179",
-   "title": "7th Miami Hardware Meetup | Holiday Happy Hour",
-   "venue": "Luma Miami",
-   "kind": "community",
-   "start": "2026-12-20T18:00:00-05:00",
-   "end": "2026-12-20T21:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/otpomjl5\n\nAddress:\nChurchill's Pub\nMiami, FL\nUnited States\n\nTime to take a load off!\nWe're closing out the year with a low-key hang at Churchill's Pub. Bring your latest build to show off, or come see what other people have been making, especially cool synth and music related stuff.\nThis isn't a demo night. No presentations, no schedule, no stage. Just hardware people hanging out, with drinks and food at the pub!\nRegular demo format will resume in January, so reach out if you want to speak!\nThank you to Rafa Vargas-Bernard from Churchill's Pub…",
-   "url": "https://luma.com/otpomjl5",
-   "location": "Churchill's Pub, 5501 NE 2nd Ave, Miami, FL 33137, USA",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "luma-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "a60774eba1fcaae8",
-   "title": "Cuerda & Clave at The Betsy Piano Bar",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-20T18:00:00-05:00",
-   "end": "2026-12-20T23:00:00-05:00",
-   "all_day": false,
-   "description": "The Betsy Piano Bar hosts Cuerda & Clave every Sunday from 6 PM to 11 PM as part of Miami Beach’s longest-running live jazz series—seven days a week, nine shows weekly.\nEnjoy the dynamic sounds of acclaimed pianist and composer Edgar Pantoja, whose music blends Cuban roots with global rhythms, alongside percussionist Gabriel Ramon Placido, a Puerto Rican artist with international orchestral and jazz experience. Together, they deliver a vibrant fusion of Latin jazz, improvisation, and world music.\nDetails & Reservations: thebetsyhotel.com/calendar",
-   "url": "https://events.miamibeachfl.gov/event/cuerda-clave-at-the-betsy-piano-bar/2026-12-20/",
-   "location": "betsey hotel, 1440 Ocean Dr, Miami Beach, Fl, 33139",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "a638172cebcbcb1e",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-20T18:00:00-05:00",
-   "end": "2026-12-20T20:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "5214fcf2c2bd21f8",
-   "title": "Sacramento Kings at Miami Heat",
-   "venue": "Miami Heat",
-   "kind": "sports",
-   "start": "2026-12-20T18:00:00-05:00",
-   "end": "2026-12-20T21:00:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/heat/schedule",
-   "location": "Kaseya Center, 601 Biscayne Blvd, Miami, FL 33132",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miami-heat",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ea6930ce0bbfa539",
-   "title": "The Ocean Drive Promenade Music Series",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-20T18:00:00-05:00",
-   "end": "2026-12-20T19:30:00-05:00",
-   "all_day": false,
-   "description": "Ocean Drive Arts presents culturally rich experiences in the heart of beautiful Miami Beach. Featuring free concerts, visual art fairs, literary events, health & wellness activities and culinary activations, these family friendly programs celebrate the best of Miami Beach with exciting local talents. Events take place Sunday afternoons among the swaying palm trees wrapped in gentle ocean breezes on the Ocean Drive Promenade located between 14th Street and 14th Place. Take a stroll on one of America’s iconic boulevards to experience the best of arts and culture with Ocean Drive Arts.\nThe Ocean…",
-   "url": "https://events.miamibeachfl.gov/event/the-ocean-drive-promenade-music-series/2026-12-20/",
-   "location": "Lummus Park – 14 Street & Ocean Drive",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7a3c2c38cbc159c9",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-20T19:30:00-05:00",
-   "end": "2026-12-20T22:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "9bae8cf61ea1f8b3",
-   "title": "The Tenors",
-   "venue": "Knight Concert Hall-Adrienne Arsht PAC",
-   "kind": "music",
-   "start": "2026-12-20T19:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp83",
-   "location": "1444 Biscayne Blvd, Miami",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "ticketmaster-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "1722d6f24ddfe147",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-20T20:45:00-05:00",
-   "end": "2026-12-20T23:15:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-08T00:24:10+00:00",
-   "city": "miami"
-  },
-  {
    "id": "837997b0e895ef0d",
    "title": "Winter Camp: Epic Earth",
    "venue": "Frost Science",
@@ -2411,6 +101,27 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-11T04:14:07+00:00",
    "city": "miami"
+  },
+  {
+   "id": "4be61d428f7ff07f",
+   "title": "YUPAC Tabling",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2026-12-21T09:30:00-05:00",
+   "end": "2026-12-21T17:30:00-05:00",
+   "all_day": false,
+   "description": "Event Title: YUPAC Tabling\nOrganization: STUDENT LIFE\nSubmitter Name: Isack, Deborah\nSubmitter Email: debbie.isack@yu.edu\nEvent Locator: 2026-ABFCLN\n\nYUPAC Tabling",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Beren-245 Lexington-Kushner Lobby",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
   },
   {
    "id": "4fbf61a7b46cd751",
@@ -2497,27 +208,6 @@
    "city": "miami"
   },
   {
-   "id": "7591725240050339",
-   "title": "Nuts and Bolts: The MFA @ JTS",
-   "venue": "Jewish Theological Seminary (JTS)",
-   "kind": "talks",
-   "start": "2026-12-21T12:00:00-05:00",
-   "end": "2026-12-21T13:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://www.jtsa.edu/event/mfa-open-house-dec-2026/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-jts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
    "id": "1d5c0ee95155b6d0",
    "title": "SGC Ambassador Drop In Hours (Wilf)",
    "venue": "Yeshiva University",
@@ -2599,6 +289,27 @@
    "source": "gables-cinema",
    "also_listed_by": [],
    "fetched_at": "2026-12-17T17:08:07+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "5c293c95ba77c820",
+   "title": "Winter Exhale: a winter solstice gathering with guided breathwork, cacao ceremony, sound bath, and guided journaling",
+   "venue": "Luma Miami",
+   "kind": "community",
+   "start": "2026-12-21T18:00:00-05:00",
+   "end": "2026-12-21T20:00:00-05:00",
+   "all_day": false,
+   "description": "Get up-to-date information at: https://luma.com/jt6zt02q\n\nAddress:\nCALMA Wellness Lounge\nFort Lauderdale, FL\nUnited States\n\nMATS WILL BE PROVIDED\nBefore the year wraps up, take an evening to slow down and reflect on what this year held for you.\nInspired by the winter solstice, we’re gathering at Calma Wellness Lounge for a quiet evening together. We’ll open with a cacao ceremony, we’ll ease into guided breathwork and then go into a sound bath presented by The Heart, closing it off with 10 minutes of guided journaling to reflect on what you want to carry into the next season.\nCome as you are…",
+   "url": "https://luma.com/jt6zt02q",
+   "location": "CALMA Wellness Lounge, 710 NW 5th Ave Ste 1091, Fort Lauderdale, FL 33311, USA",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "luma-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -2831,6 +542,27 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-11T04:14:07+00:00",
    "city": "nyc"
+  },
+  {
+   "id": "0413324a67a61d1c",
+   "title": "DUNE: PART 3",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2026-12-21T21:45:00-05:00",
+   "end": "2026-12-22T00:15:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/dune-part-three",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
   },
   {
    "id": "7ae4e4c885dff1b7",
@@ -3234,6 +966,48 @@
    "city": "nyc"
   },
   {
+   "id": "c2eb5496f4d7b334",
+   "title": "DUNE: PART 3",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2026-12-22T21:45:00-05:00",
+   "end": "2026-12-23T00:15:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/dune-part-three",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "d1d4070b17bdeae0",
+   "title": "Shanghai: Christmas and New Year Gala",
+   "venue": "Columbia Business School",
+   "kind": "talks",
+   "start": "2026-12-23T06:00:00-05:00",
+   "end": "2026-12-23T09:00:00-05:00",
+   "all_day": false,
+   "description": "Winter brings new beginnings and warm gatherings. The Alumni Club of Shanghai's Christmas and New Year Party is now open for registration.\nThe Club is looking forward to meeting fellow alumni, reflecting on this year and welcoming the new one.\n\nDate: Wednesay, December 23, 2026\nTime: 07:00 PM - 10:00 PM\nLocation: Ambra Haus, 南京东路123号1层z104、z105, Shanghai China\n\nYou may register here.\n---\nEvent Details: https://groups.gsb.columbia.edu/rsvp?id=157003",
+   "url": "https://groups.gsb.columbia.edu/rsvp?id=157003",
+   "location": "Sign in to download the location",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-columbia-business",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
    "id": "18f229cc09d14843",
    "title": "Painting From Sketches: The Modern Still Life (Mornings)",
    "venue": "Oolite Arts",
@@ -3386,7 +1160,7 @@
    "venue": "The Bass",
    "kind": "art",
    "start": "2026-12-23T15:00:00-05:00",
-   "end": "2027-01-10T20:00:00-05:00",
+   "end": "2026-12-23T20:00:00-05:00",
    "all_day": false,
    "description": "",
    "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-23/",
@@ -3398,7 +1172,7 @@
    },
    "source": "the-bass",
    "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -3696,6 +1470,27 @@
    "city": "miami"
   },
   {
+   "id": "039677eb5e2db6bc",
+   "title": "DUNE: PART 3",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2026-12-23T21:45:00-05:00",
+   "end": "2026-12-24T00:15:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/dune-part-three",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
    "id": "30242e617dcd8d65",
    "title": "SGC Ambassador Drop-In Hours (Beren)",
    "venue": "Yeshiva University",
@@ -3785,7 +1580,7 @@
    "venue": "The Bass",
    "kind": "art",
    "start": "2026-12-24T15:00:00-05:00",
-   "end": "2027-01-11T20:00:00-05:00",
+   "end": "2026-12-24T20:00:00-05:00",
    "all_day": false,
    "description": "",
    "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-24/",
@@ -3797,7 +1592,7 @@
    },
    "source": "the-bass",
    "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -3904,6 +1699,27 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-15T08:22:26+00:00",
    "city": "nyc"
+  },
+  {
+   "id": "4de3131e856f0afe",
+   "title": "DUNE: PART 3",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2026-12-24T21:45:00-05:00",
+   "end": "2026-12-25T00:15:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/dune-part-three",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
   },
   {
    "id": "5eeb3cfea709a89a",
@@ -4029,6 +1845,27 @@
    "source": "gables-cinema",
    "also_listed_by": [],
    "fetched_at": "2026-12-17T17:08:07+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "df2d27c7b97fec07",
+   "title": "The Shop Holiday Pop Up",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-25T15:00:00-05:00",
+   "end": "2026-12-25T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/the-shop-holiday-pop-up/2026-12-25/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -4158,12 +1995,33 @@
    "city": "miami"
   },
   {
-   "id": "51095bf2781dc3c2",
+   "id": "b5097109ed83f292",
+   "title": "Open Studio",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-26T12:30:00-05:00",
+   "end": "2026-12-26T16:30:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/open-studio/2026-12-26/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "41bee9e869611b49",
    "title": "DUNE: PART 3",
    "venue": "O Cinema South Beach",
    "kind": "film",
-   "start": "2026-12-26T13:00:00-05:00",
-   "end": "2026-12-26T15:30:00-05:00",
+   "start": "2026-12-26T14:00:00-05:00",
+   "end": "2026-12-26T16:30:00-05:00",
    "all_day": false,
    "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
    "url": "https://www.o-cinema.org/events/dune-part-three",
@@ -4175,7 +2033,7 @@
    },
    "source": "o-cinema",
    "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -4200,12 +2058,75 @@
    "city": "miami"
   },
   {
-   "id": "3cf1236a2e532895",
+   "id": "be5d40abdce6ce80",
+   "title": "Between Tides in Collins Park",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-26T15:00:00-05:00",
+   "end": "2026-12-26T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-26/",
+   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "26c17f21daaf1131",
+   "title": "Miami Art Passport | Miami Art Week",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-26T15:00:00-05:00",
+   "end": "2026-12-26T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-26/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "a63f655aa0a3abed",
+   "title": "The Shop Holiday Pop Up",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-26T15:00:00-05:00",
+   "end": "2026-12-26T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/the-shop-holiday-pop-up/2026-12-26/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "4f068ac77b81b131",
    "title": "DUNE: PART 3",
    "venue": "O Cinema South Beach",
    "kind": "film",
-   "start": "2026-12-26T15:45:00-05:00",
-   "end": "2026-12-26T18:15:00-05:00",
+   "start": "2026-12-26T17:00:00-05:00",
+   "end": "2026-12-26T19:30:00-05:00",
    "all_day": false,
    "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
    "url": "https://www.o-cinema.org/events/dune-part-three",
@@ -4217,7 +2138,28 @@
    },
    "source": "o-cinema",
    "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "aa34e6acbbcad2e1",
+   "title": "The Bass Highlight Tours",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-26T17:00:00-05:00",
+   "end": "2026-12-26T17:45:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/the-bass-highlight-tours/2026-12-26/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -4239,27 +2181,6 @@
    "source": "gables-cinema",
    "also_listed_by": [],
    "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "b369e7415c738f9b",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-26T18:00:00-05:00",
-   "end": "2026-12-26T20:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
    "city": "miami"
   },
   {
@@ -4305,12 +2226,12 @@
    "city": "miami"
   },
   {
-   "id": "7b9c7bfc7482a2ec",
+   "id": "0cb635f589cb7202",
    "title": "DUNE: PART 3",
    "venue": "O Cinema South Beach",
    "kind": "film",
-   "start": "2026-12-26T20:45:00-05:00",
-   "end": "2026-12-26T23:15:00-05:00",
+   "start": "2026-12-26T20:00:00-05:00",
+   "end": "2026-12-26T22:30:00-05:00",
    "all_day": false,
    "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
    "url": "https://www.o-cinema.org/events/dune-part-three",
@@ -4322,7 +2243,7 @@
    },
    "source": "o-cinema",
    "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -4431,6 +2352,27 @@
    "city": "miami"
   },
   {
+   "id": "87a559c91a0945c4",
+   "title": "Open Studio",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-27T12:30:00-05:00",
+   "end": "2026-12-27T16:30:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/open-studio/2026-12-27/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
    "id": "7bff906e39a64484",
    "title": "Chargers at 🏈 [TeamCalendar.com] Dolphins",
    "venue": "Miami Dolphins",
@@ -4473,6 +2415,27 @@
    "city": "nyc"
   },
   {
+   "id": "882032ea2f2cc9cc",
+   "title": "DUNE: PART 3",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2026-12-27T14:00:00-05:00",
+   "end": "2026-12-27T16:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/dune-part-three",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
    "id": "1543119e3eec29b5",
    "title": "The Debut",
    "venue": "Coral Gables Art Cinema",
@@ -4491,6 +2454,90 @@
    "source": "gables-cinema",
    "also_listed_by": [],
    "fetched_at": "2026-12-17T17:08:07+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "1517890691b4996d",
+   "title": "Between Tides in Collins Park",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-27T15:00:00-05:00",
+   "end": "2026-12-27T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-27/",
+   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "3fe130fe0ee7947f",
+   "title": "Miami Art Passport | Miami Art Week",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-27T15:00:00-05:00",
+   "end": "2026-12-27T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-27/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "92a211c4bcb50c67",
+   "title": "The Shop Holiday Pop Up",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-27T15:00:00-05:00",
+   "end": "2026-12-27T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/the-shop-holiday-pop-up/2026-12-27/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "d5530d2489eb4dd0",
+   "title": "DUNE: PART 3",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2026-12-27T17:00:00-05:00",
+   "end": "2026-12-27T19:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/dune-part-three",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -4622,6 +2669,27 @@
    "city": "miami"
   },
   {
+   "id": "b5cd13a581bcfd72",
+   "title": "DUNE: PART 3",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2026-12-27T20:00:00-05:00",
+   "end": "2026-12-27T22:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/dune-part-three",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
    "id": "78d29fe5d1a30885",
    "title": "Winter Camp: Space Quest",
    "venue": "Frost Science",
@@ -4661,6 +2729,27 @@
    "source": "miamibeach-arts",
    "also_listed_by": [],
    "fetched_at": "2026-12-15T08:22:26+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "2109620299ce73b7",
+   "title": "Lines in Motion",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-28T12:00:00-05:00",
+   "end": "2026-12-28T18:30:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/lines-in-motion/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -4704,6 +2793,27 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-15T08:22:26+00:00",
    "city": "nyc"
+  },
+  {
+   "id": "7830f26252ca1a43",
+   "title": "Tricks of the Eye",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-28T12:00:00-05:00",
+   "end": "2026-12-28T18:30:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/tricks-of-the-eye/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
   },
   {
    "id": "f4204b48fb665cc1",
@@ -4766,6 +2876,27 @@
    "source": "gables-cinema",
    "also_listed_by": [],
    "fetched_at": "2026-12-17T17:08:07+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "303b974d28e74c61",
+   "title": "ProductGal Happy Hour Meet-up",
+   "venue": "Luma Miami",
+   "kind": "community",
+   "start": "2026-12-28T17:00:00-05:00",
+   "end": "2026-12-28T19:00:00-05:00",
+   "all_day": false,
+   "description": "Get up-to-date information at: https://luma.com/2wbvc6is\n\nAddress:\nCheck event page for more details.\n\nProductGal started as a handful of dinner parties in Chicago for women in product, and I'm building it into a community for women building in and outside their 9–5. I have family in Miami now so it feels like a natural next stop, so let's plant some seeds here too before the year ends 🌱\nThis is a casual meetup to make new intros with people on the same frequency. Bring the friend you talk career, product, or goals with. Let's all hang!\n(Make sure your plus-one RSVPs too so we have a…",
+   "url": "https://luma.com/2wbvc6is",
+   "location": "https://luma.com/event/evt-RfFIvEx52TIhZ0r",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "luma-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "miami"
   },
   {
@@ -4872,6 +3003,27 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-15T08:22:26+00:00",
    "city": "nyc"
+  },
+  {
+   "id": "72500ee471e090c4",
+   "title": "Pattern Play",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-29T12:00:00-05:00",
+   "end": "2026-12-29T18:30:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/pattern-play/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
   },
   {
    "id": "d68fc62aa6943b77",
@@ -5019,6 +3171,27 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-17T17:08:07+00:00",
    "city": "nyc"
+  },
+  {
+   "id": "8da1ac4ea5e91995",
+   "title": "Inspired by You 2027 Vision Board Calendars",
+   "venue": "Luma Miami",
+   "kind": "community",
+   "start": "2026-12-29T19:30:00-05:00",
+   "end": "2026-12-29T21:30:00-05:00",
+   "all_day": false,
+   "description": "Get up-to-date information at: https://luma.com/a8miybct\n\nAddress:\nChimba\nMiami, Florida\nUnited States\n\nA night of crafts & connection as we draw inspiration from within to create vision board calendars for the new year! Take this time to disconnect from your phone and connect with your community to dream big for the year ahead 🌟\nCollage and paint your 2027 goals around a full-year calendar, so you see them every time you check a date.\nAll art supplies included in the cost of the ticket. Happy hour priced food & drinks available for purchase at the bar all night long.\nOur Authentic Art is…",
+   "url": "https://luma.com/a8miybct",
+   "location": "Chimba, 2830 NE 2nd Ave, Miami, FL 33137, USA",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "luma-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
   },
   {
    "id": "11122bb4bb6536a7",
@@ -5375,6 +3548,615 @@
    "source": "nyc-yeshiva-u",
    "also_listed_by": [],
    "fetched_at": "2026-12-17T17:08:07+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "734bd868cc3d9776",
+   "title": "SGC Ambassador Drop-In Hours (Beren)",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2026-12-31T12:00:00-05:00",
+   "end": "2026-12-31T17:30:00-05:00",
+   "all_day": false,
+   "description": "Event Title: SGC Ambassador Drop-In Hours (Beren)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATV\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Beren-245 Lexington-Kushner Lobby",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "a44e33528f00e446",
+   "title": "SGC Ambassador Drop-In Hours (Wilf)",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2026-12-31T12:00:00-05:00",
+   "end": "2026-12-31T19:30:00-05:00",
+   "all_day": false,
+   "description": "Event Title: SGC Ambassador Drop-In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFAVB\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "9ef90e2dc1a1dbff",
+   "title": "The Debut",
+   "venue": "Coral Gables Art Cinema",
+   "kind": "film",
+   "start": "2026-12-31T12:30:00-05:00",
+   "end": "2026-12-31T15:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://gablescinema.com/calendar/",
+   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "gables-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "884da647af1753e2",
+   "title": "Brooklyn Nets at Sacramento Kings",
+   "venue": "Brooklyn Nets",
+   "kind": "sports",
+   "start": "2026-12-31T18:00:00-05:00",
+   "end": "2026-12-31T21:00:00-05:00",
+   "all_day": false,
+   "description": "NBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/nets/schedule",
+   "location": "Golden 1 Center, 500 David J Stern Walk, Sacramento, CA 95814",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-nets",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "f1167113babaa506",
+   "title": "Thursday Night Torah Programming",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2026-12-31T19:00:00-05:00",
+   "end": "2026-12-31T22:00:00-05:00",
+   "all_day": false,
+   "description": "Event Title: Thursday Night Torah Programming\nOrganization: STUDENT LIFE\nSubmitter Name: Fine, Azriel\nSubmitter Email: azriel.fine@yu.edu\nEvent Locator: 2026-ABDRSK\n\nThursday Night Torah Programming",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Beren-245 Lexington-Lea and Leon Eisenberg Beit Midrash",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "d31b1e5096d77503",
+   "title": "Miami Heat at Oklahoma City Thunder",
+   "venue": "Miami Heat",
+   "kind": "sports",
+   "start": "2026-12-31T20:00:00-05:00",
+   "end": "2026-12-31T23:00:00-05:00",
+   "all_day": false,
+   "description": "NBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/heat/schedule",
+   "location": "Paycom Center, 100 West Reno, Oklahoma City, OK 73102",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miami-heat",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "588993cd671e72f5",
+   "title": "Orchestra Miami's New Year's Eve Celebration",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2026-12-31T20:00:00-05:00",
+   "end": "2026-12-31T23:30:00-05:00",
+   "all_day": false,
+   "description": "Thursday, Dec. 31 | 8 PM–Midnight | Collins Park Beachfront (on the sand between 21 and 22 streets)\nCelebrate New Year’s Eve with Orchestra Miami and special guests AfroBeta at Orchestra Miami’s FREE New Year’s Eve Celebration. The festivities start at 8 p.m. with a performance by the Orchestra Miami String Quartet. The full orchestra takes the stage at 10 p.m. followed by a spectacular fireworks display at midnight sponsored by the City of Miami Beach. Get ready for an electrifying night where the power of a 38-piece orchestra meets the unstoppable energy of AfroBeta, Miami’s dynamic…",
+   "url": "https://events.miamibeachfl.gov/event/orchestra-miamis-new-years-eve-celebration/",
+   "location": "Collins Park Beach, 21 Street and the beach, Miami Beach, Florida, 33140",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "e3ac1abd126d6e4e",
+   "title": "Lettuce",
+   "venue": "Miami Beach Bandshell",
+   "kind": "music",
+   "start": "2026-12-31T20:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "description": "",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZbk3",
+   "location": "7275 Collins Avenue, Miami Beach FL 33141, Miami Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "ticketmaster-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "918a9a37ce5b9650",
+   "title": "New York Knicks at Phoenix Suns (NBA TV)",
+   "venue": "New York Knicks",
+   "kind": "sports",
+   "start": "2026-12-31T21:00:00-05:00",
+   "end": "2027-01-01T00:00:00-05:00",
+   "all_day": false,
+   "description": "National TV: NBA TV\n\nNBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/knicks/schedule",
+   "location": "Mortgage Matchup Center, 201 E Jefferson St, Phoenix, AZ 85004",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-knicks",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "e814c25e6d832606",
+   "title": "Lettuce",
+   "venue": "Miami Beach Bandshell",
+   "kind": "music",
+   "start": "2026-12-31T21:30:00-05:00",
+   "end": "2027-01-01T00:30:00-05:00",
+   "all_day": false,
+   "description": "Ring in the New Year with two unforgettable nights of funk as Lettuce returns to the Miami Beach Bandshell on their Cook Tour!",
+   "url": "https://miamibeachbandshell.com/event/lettuce/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "bandshell",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "c036d805039c57de",
+   "title": "Cram & Crunch Wilf",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2026-12-31T22:00:00-05:00",
+   "end": "2026-12-31T22:59:00-05:00",
+   "all_day": false,
+   "description": "Event Title: Cram & Crunch Wilf\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAGQ\n\nLate night study break!",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Wilf-Rubin Hall-Furman Dining Hall",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "14f8a179711758f7",
+   "title": "Miami Beach New Year's Day Celebration",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-01T18:00:00-05:00",
+   "end": "2027-01-01T19:30:00-05:00",
+   "all_day": false,
+   "description": "Celebrate the New Year in a dazzling outdoor concert as part of Miami Beach OnStage! with incredible talent from the Miami Beach Classical Music Festival Orchestra featuring MMF Youth Program and Alumni singers. Enjoy the marvels of a full orchestra as we fill Lummus Park with a program of traditional New Year’s concert music, including your favorite Viennese waltzes, combined with Latin Zarzuela and Broadway favorites.\nIn addition to the full orchestra, an all-star lineup of soloists from our MMF Youth Program and Alumni Division singers conducted by Artistic Director and founder, Maestro…",
+   "url": "https://events.miamibeachfl.gov/event/newyearsday/",
+   "location": "Lummus Park – 12 Street & Ocean Drive",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "40969994d6e9ec4b",
+   "title": "New Year's Day Celebration",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-01T18:00:00-05:00",
+   "end": "2027-01-01T19:30:00-05:00",
+   "all_day": false,
+   "description": "Friday, Jan. 1 | 6 PM–7:30 PM | Lummus Park, 12 Street and Ocean Drive\nCelebrate the New Year with a dazzling outdoor concert as part of the City of Miami Beach OnStage! program with talent from the Miami Beach Classical Music Festival MMF Youth Program and alumni singers.",
+   "url": "https://events.miamibeachfl.gov/event/new-years-day-celebration/",
+   "location": "Lummus Park – 12 Street & Ocean Drive",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "3ccbd9d49a836ded",
+   "title": "Lettuce",
+   "venue": "Miami Beach Bandshell",
+   "kind": "music",
+   "start": "2027-01-01T20:15:00-05:00",
+   "end": "2027-01-01T23:00:00-05:00",
+   "all_day": false,
+   "description": "Lettuce will ring in the new year with a 2-night run on December 31st, and January 1st!",
+   "url": "https://miamibeachbandshell.com/event/lettuce-2/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "bandshell",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "7acd43c3cf85c13a",
+   "title": "Salute to Vienna New Year’s Concert",
+   "venue": "Arsht Center",
+   "kind": "stage",
+   "start": "2027-01-02T00:00:00-05:00",
+   "end": "2027-01-03T00:00:00-05:00",
+   "all_day": true,
+   "description": "Viennese waltzes, operetta selections and orchestral pageantry welcome the new year at the Adrienne Arsht Center. Salute to Vienna New Year’s Concert takes place Saturday, January 2, continuing the annual holiday tradition co-presented by the Arsht Center and Glatz Loft Concerts.\n\nThe concert evokes Vienna’s Golden Age with music by Johann Strauss Jr. and other selections associated with the city’s New Year’s concert tradition. The program features the Strauss Symphony of America under the direction of Budapest conductor András Deák, with soprano Mónika Fischl, tenor Franz Gürtelschmied and…",
+   "url": "https://www.miamiandbeaches.com/event/salute-to-vienna-new-years-concert/19207",
+   "location": "Adrienne Arsht Center for the Performing Arts of Miami-Dade County, 1300 Biscayne Blvd., Miami, FL",
+   "price": {
+    "free": false,
+    "min": 58.5,
+    "text": "$58.5"
+   },
+   "source": "arsht",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "fe3f9911d226b1aa",
+   "title": "Member Morning: The Science Behind Pixar",
+   "venue": "Frost Science",
+   "kind": "tech",
+   "start": "2027-01-02T10:00:00-05:00",
+   "end": "2027-01-02T11:00:00-05:00",
+   "all_day": false,
+   "description": "Enjoy exclusive early access to this special exhibition from 10:00–11:00 a.m. on the first Saturday of every month.",
+   "url": "https://www.frostscience.org/event/member-morning-the-science-behind-pixar-jan/",
+   "location": "FL",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "frost-science",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "97864ea4dda6dc3f",
+   "title": "New Year's Run + Longevity Chat w/ Matcha",
+   "venue": "Luma Miami",
+   "kind": "community",
+   "start": "2027-01-02T10:00:00-05:00",
+   "end": "2027-01-02T12:00:00-05:00",
+   "all_day": false,
+   "description": "Get up-to-date information at: https://luma.com/age-1wvo\n\nAddress:\n7601 Atlantic Way\nWe will meet in the \"Pirate Park\" blackground.\nMiami Beach, FL\nUnited States\n\nNew Year's Run + Longevity Chat w/ Matcha🍵🏃‍♀️\nStart your new year off right! Join the Longevity Miami community for a relaxed Zone 2 run by the sea, followed by matcha, coffee, and meaningful conversation.\n📅 When: Saturday, January 2, 10:00 am\n📍 Meeting point: Pirate Park near the playground at Alto del Mar Park\n🏃 Route: 2 km toward Bal Harbour Beach and 2 km back, for a total of 4 km\n🍵 Afterward: Matcha or coffee at The Love…",
+   "url": "https://luma.com/age-1wvo",
+   "location": "7601 Atlantic Way, Miami Beach, FL 33141, USA",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "luma-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "b6d3b9b70b5c6bec",
+   "title": "New York Knicks at Denver Nuggets (NBA TV)",
+   "venue": "New York Knicks",
+   "kind": "sports",
+   "start": "2027-01-02T17:00:00-05:00",
+   "end": "2027-01-02T20:00:00-05:00",
+   "all_day": false,
+   "description": "National TV: NBA TV\n\nNBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/knicks/schedule",
+   "location": "Ball Arena, 1000 Chopper Circle, Denver, CO 80204",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-knicks",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "62b1f16adb0b0db1",
+   "title": "Miami Heat at New Orleans Pelicans",
+   "venue": "Miami Heat",
+   "kind": "sports",
+   "start": "2027-01-02T19:00:00-05:00",
+   "end": "2027-01-02T22:00:00-05:00",
+   "all_day": false,
+   "description": "NBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/heat/schedule",
+   "location": "Smoothie King Center, 1501 Dave Dixon Drive, New Orleans, LA 70113",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miami-heat",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "76c7764dede1c42b",
+   "title": "Brooklyn Nets at Golden State Warriors",
+   "venue": "Brooklyn Nets",
+   "kind": "sports",
+   "start": "2027-01-02T20:30:00-05:00",
+   "end": "2027-01-02T23:30:00-05:00",
+   "all_day": false,
+   "description": "NBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/nets/schedule",
+   "location": "Chase Center, 300 16th Street, San Francisco, CA 94158",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-nets",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "c5a69411880c31c7",
+   "title": "Live on the Plaza: Smooth Jazz Syndicate",
+   "venue": "Arsht Center",
+   "kind": "stage",
+   "start": "2027-01-03T00:00:00-05:00",
+   "end": "2027-01-04T00:00:00-05:00",
+   "all_day": true,
+   "description": "Smooth jazz, R&B and pop meet in an outdoor performance by Smooth Jazz Syndicate at the Adrienne Arsht Center. Presented Sunday, January 3 as part of the Live on the Plaza series, the ensemble brings a rotating lineup of musicians and vocalists to the Parker and Vann Thomson Plaza for the Arts.\n\nThe group’s repertoire combines original material with jazz-driven arrangements of familiar pop and R&B songs, balancing polished ensemble playing with a contemporary approach to the genre.\n\nLight bites and beverages are available before the performance, with happy hour pricing offered prior to the…",
+   "url": "https://www.miamiandbeaches.com/event/live-on-the-plaza-smooth-jazz-syndicate/42819",
+   "location": "Adrienne Arsht Center for the Performing Arts of Miami-Dade County, 1300 Biscayne Blvd., Miami, FL",
+   "price": {
+    "free": false,
+    "min": 29.25,
+    "text": "$29.25"
+   },
+   "source": "arsht",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "9fa671bc973eae96",
+   "title": "Lincoln Road Farmer's Market",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-03T09:00:00-05:00",
+   "end": "2027-01-03T18:00:00-05:00",
+   "all_day": false,
+   "description": "On Meridian Avenue through Washington Avenue, local vendors gather along Lincoln Road to sell fruits, vegetables, fresh-cut flowers and more. Rain or shine, guests are welcome to explore the area to find regional treasures.\nEvery Sunday at 9:00 AM – 6:00 PM on Lincoln Road.",
+   "url": "https://events.miamibeachfl.gov/event/lincoln-road-farmers-market/2027-01-03/",
+   "location": "Lenox Avenue & Lincoln Road, Miami Beach, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "156f3e4cd1d7aa9d",
+   "title": "Bills at 🏈 [TeamCalendar.com] Dolphins",
+   "venue": "Miami Dolphins",
+   "kind": "sports",
+   "start": "2027-01-03T13:00:00-05:00",
+   "end": "2027-01-03T16:00:00-05:00",
+   "all_day": false,
+   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
+   "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
+   "location": "Hard Rock Stadium",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miami-dolphins",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "f1cf8e3f0e41bb9c",
+   "title": "Vikings at 🏈 [TeamCalendar.com] Jets",
+   "venue": "New York Jets",
+   "kind": "sports",
+   "start": "2027-01-03T13:00:00-05:00",
+   "end": "2027-01-03T16:00:00-05:00",
+   "all_day": false,
+   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
+   "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
+   "location": "MetLife Stadium",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-jets",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "cb165f51ccc720bc",
+   "title": "🏈 [TeamCalendar.com] Giants at Cowboys",
+   "venue": "New York Giants",
+   "kind": "sports",
+   "start": "2027-01-03T13:00:00-05:00",
+   "end": "2027-01-03T16:00:00-05:00",
+   "all_day": false,
+   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
+   "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
+   "location": "AT&T Stadium",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-giants",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "69d27345b23fb429",
+   "title": "Cuerda & Clave at The Betsy Piano Bar",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-03T18:00:00-05:00",
+   "end": "2027-01-03T23:00:00-05:00",
+   "all_day": false,
+   "description": "The Betsy Piano Bar hosts Cuerda & Clave every Sunday from 6 PM to 11 PM as part of Miami Beach’s longest-running live jazz series—seven days a week, nine shows weekly.\nEnjoy the dynamic sounds of acclaimed pianist and composer Edgar Pantoja, whose music blends Cuban roots with global rhythms, alongside percussionist Gabriel Ramon Placido, a Puerto Rican artist with international orchestral and jazz experience. Together, they deliver a vibrant fusion of Latin jazz, improvisation, and world music.\nDetails & Reservations: thebetsyhotel.com/calendar",
+   "url": "https://events.miamibeachfl.gov/event/cuerda-clave-at-the-betsy-piano-bar/2027-01-03/",
+   "location": "betsey hotel, 1440 Ocean Dr, Miami Beach, Fl, 33139",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "8c8e72b5f5aeff43",
+   "title": "The Ocean Drive Promenade Music Series",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-03T18:00:00-05:00",
+   "end": "2027-01-03T19:30:00-05:00",
+   "all_day": false,
+   "description": "Ocean Drive Arts presents culturally rich experiences in the heart of beautiful Miami Beach. Featuring free concerts, visual art fairs, literary events, health & wellness activities and culinary activations, these family friendly programs celebrate the best of Miami Beach with exciting local talents. Events take place Sunday afternoons among the swaying palm trees wrapped in gentle ocean breezes on the Ocean Drive Promenade located between 14th Street and 14th Place. Take a stroll on one of America’s iconic boulevards to experience the best of arts and culture with Ocean Drive Arts.\nThe Ocean…",
+   "url": "https://events.miamibeachfl.gov/event/the-ocean-drive-promenade-music-series/2027-01-03/",
+   "location": "Lummus Park – 14 Street & Ocean Drive",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "464e435b8b3ad923",
+   "title": "Cram and Crunch Beren",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2027-01-03T20:30:00-05:00",
+   "end": "2027-01-03T21:30:00-05:00",
+   "all_day": false,
+   "description": "Event Title: Cram & Crunch Beren\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABDZJD\n\nCome have a late night treat during finals!",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Beren-245 Lexington-Kushner Dining Hall",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "1be8dd9a6efb60e0",
+   "title": "Cram & Crunch Wilf",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2027-01-03T22:00:00-05:00",
+   "end": "2027-01-03T22:59:00-05:00",
+   "all_day": false,
+   "description": "Event Title: Cram & Crunch Wilf\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAGQ\n\nLate night study break!",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Wilf-Rubin Hall-Furman Dining Hall",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-21T05:31:40+00:00",
    "city": "nyc"
   }
  ]
