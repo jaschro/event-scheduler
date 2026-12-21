@@ -150,6 +150,36 @@ def build_event(raw: RawEvent, *, source, city, fetched_at: str) -> dict[str, An
     }
 
 
+def trim_series_ends(events: list[dict[str, Any]]) -> None:
+    """Some feeds (The Bass) give every daily showing of a series the end date of the whole
+    series, so each one would stretch over weeks and stack up on the page. When a timed
+    occurrence runs past the start of a later occurrence of the same title from the same
+    source, keep its end time but put it on the occurrence's own day. The last occurrence
+    gets the same fix when its siblings needed it."""
+    groups: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    for ev in events:
+        if not ev.get("all_day") and ev.get("end"):
+            groups.setdefault((ev["source"], normalize_title(ev["title"])), []).append(ev)
+
+    def to_own_day(ev: dict[str, Any]) -> None:
+        start = datetime.fromisoformat(ev["start"])
+        same_day = datetime.combine(start.date(), datetime.fromisoformat(ev["end"]).timetz())
+        ev["end"] = iso(same_day) if same_day > start else None
+
+    for group in groups.values():
+        group.sort(key=lambda e: datetime.fromisoformat(e["start"]))
+        trimmed = False
+        for ev, nxt in zip(group, group[1:]):
+            start, end = datetime.fromisoformat(ev["start"]), datetime.fromisoformat(ev["end"])
+            next_start = datetime.fromisoformat(nxt["start"])
+            if end > next_start and next_start.date() != start.date():
+                to_own_day(ev)
+                trimmed = True
+        last = group[-1]
+        if trimmed and datetime.fromisoformat(last["end"]).date() > datetime.fromisoformat(last["start"]).date():
+            to_own_day(last)
+
+
 def effective_end(event: dict[str, Any], default_hours: float) -> datetime:
     start = datetime.fromisoformat(event["start"])
     if event.get("end"):

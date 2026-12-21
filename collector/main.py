@@ -23,7 +23,7 @@ from .adapters import ADAPTERS
 from .adapters.base import Context, SourceNotConfigured
 from .config import Config, Source, load_config
 from .dedupe import dedupe
-from .normalize import build_event, in_window, passes_filter
+from .normalize import build_event, in_window, passes_filter, trim_series_ends
 from .polite import PoliteSession
 
 log = logging.getLogger("collector")
@@ -63,14 +63,16 @@ def collect_source(src: Source, ctx: Context, cfg: Config, fetched_at: str) -> l
 
 def process_payload(adapter, payload, src: Source, ctx: Context, cfg: Config, fetched_at: str) -> list[dict[str, Any]]:
     hours = cfg.settings["default_duration_hours"]
-    events = []
+    built = []
     renames = [(re.compile(pat), repl) for pat, repl in (src.params.get("rename") or [])]
     for raw in adapter.parse(payload, src, ctx):
         for pat, repl in renames:  # params.rename: [[regex, replacement], ...] applied to titles in order
             raw.title = pat.sub(repl, raw.title or "")
         ev = build_event(raw, source=src, city=ctx.city, fetched_at=fetched_at)
-        if ev and in_window(ev, ctx.now, ctx.window_end, hours) and passes_filter(ev, src.filter):
-            events.append(ev)
+        if ev:
+            built.append(ev)
+    trim_series_ends(built)
+    events = [ev for ev in built if in_window(ev, ctx.now, ctx.window_end, hours) and passes_filter(ev, src.filter)]
     events.sort(key=lambda e: (datetime.fromisoformat(e["start"]), e["title"], e["id"]))
     return events
 
