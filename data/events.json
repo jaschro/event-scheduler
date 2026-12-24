@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T20:06:34+00:00",
+ "generated_at": "2026-12-24T17:35:31+00:00",
  "window": {
-  "start": "2026-12-21",
+  "start": "2026-12-24",
   "days": 14
  },
  "cities": [
@@ -103,701 +103,6 @@
    "city": "miami"
   },
   {
-   "id": "4be61d428f7ff07f",
-   "title": "YUPAC Tabling",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-21T09:30:00-05:00",
-   "end": "2026-12-21T17:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: YUPAC Tabling\nOrganization: STUDENT LIFE\nSubmitter Name: Isack, Deborah\nSubmitter Email: debbie.isack@yu.edu\nEvent Locator: 2026-ABFCLN\n\nYUPAC Tabling",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "4fbf61a7b46cd751",
-   "title": "Beren Blood Drive",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-21T10:00:00-05:00",
-   "end": "2026-12-21T22:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Beren Blood Drive\nOrganization: STUDENT LIFE\nSubmitter Name: Felder Sugarman, Stephanie\nSubmitter Email: stephanie.sugarman@yu.edu\nEvent Locator: 2026-ABFBRC\n\nJoin the New York Blood Center and our Student Leaders as they encourage members of our Beren campus to donate blood!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-36th Street Residence Hall-Back Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "afd124c6530ab22e",
-   "title": "Beyond the Image",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-21T12:00:00-05:00",
-   "end": "2026-12-21T18:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/beyond-the-image/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7b79908352664f28",
-   "title": "Color Galore",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-21T12:00:00-05:00",
-   "end": "2026-12-21T18:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/color-galore/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "1d5c0ee95155b6d0",
-   "title": "SGC Ambassador Drop In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-21T12:00:00-05:00",
-   "end": "2026-12-21T19:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATW\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "cb160c55dc7715b9",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-21T12:00:00-05:00",
-   "end": "2026-12-21T16:30:00-05:00",
-   "all_day": false,
-   "description": "Organization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATR\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or actively applying for internships and jobs, we're here…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "e970f86d98099526",
-   "title": "Moonlighter FabLab: Maker Club Afterschool Enrichment - 2026-2027",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-21T15:30:00-05:00",
-   "end": "2026-12-21T16:30:00-05:00",
-   "all_day": false,
-   "description": "Quality project-based learning activities that introduce various STEAM concepts for students ages 7-12.\n\nThis exciting design and engineering club inspires students to pursue futures in science and technology. Students build mechanical, artistic, and engineering skills and learn to act as inventors in their own right. Students keep their inventions and can proudly share their projects with family and friends.\nPrice: $395\nFormat: 4 Packages – 10 Sessions Each\nSchedule: Mondays and Wednesdays from 4:30 pm – 5:30 pm\nAges: Ideal for ages 7–14\nAll Materials Included\nFall Package 1 (10…",
-   "url": "https://events.miamibeachfl.gov/event/moonlighter-fablab-maker-club-afterschool-enrichment-2026-2027/2026-12-21/",
-   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "c73002805a4a46c8",
-   "title": "The Friend's House is Here",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-21T16:30:00-05:00",
-   "end": "2026-12-21T19:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "5c293c95ba77c820",
-   "title": "Winter Exhale: a winter solstice gathering with guided breathwork, cacao ceremony, sound bath, and guided journaling",
-   "venue": "Luma Miami",
-   "kind": "community",
-   "start": "2026-12-21T18:00:00-05:00",
-   "end": "2026-12-21T20:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/jt6zt02q\n\nAddress:\nCALMA Wellness Lounge\nFort Lauderdale, FL\nUnited States\n\nMATS WILL BE PROVIDED\nBefore the year wraps up, take an evening to slow down and reflect on what this year held for you.\nInspired by the winter solstice, we’re gathering at Calma Wellness Lounge for a quiet evening together. We’ll open with a cacao ceremony, we’ll ease into guided breathwork and then go into a sound bath presented by The Heart, closing it off with 10 minutes of guided journaling to reflect on what you want to carry into the next season.\nCome as you are…",
-   "url": "https://luma.com/jt6zt02q",
-   "location": "CALMA Wellness Lounge, 710 NW 5th Ave Ste 1091, Fort Lauderdale, FL 33311, USA",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "luma-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "14360604f5746288",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-21T18:45:00-05:00",
-   "end": "2026-12-21T21:15:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7de0efe26ebe3893",
-   "title": "A Very Jewish Christmas: Christmas in Yiddish Tradition",
-   "venue": "YIVO Institute for Jewish Research",
-   "kind": "talks",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://yivo.org/Christmas2026",
-   "location": "YIVO, 15 W 16th St, New York",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yivo",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "91fc9581b004574f",
-   "title": "A Very Jewish Christmas: Christmas in Yiddish Tradition – In-person Program and Live on Zoom",
-   "venue": "Center for Jewish History",
-   "kind": "talks",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "description": "",
-   "url": "https://programs.cjh.org/event/christmas-2026-12-21",
-   "location": "Center for Jewish History, 15 W 16th St, New York",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-cjh",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "e9ca71ff0e9d880b",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": "2026-12-21T21:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "a06911db85ef4e10",
-   "title": "New York Knicks at Cleveland Cavaliers (Peacock / NBC Sports Network)",
-   "venue": "New York Knicks",
-   "kind": "sports",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": "2026-12-21T22:00:00-05:00",
-   "all_day": false,
-   "description": "National TV: Peacock / NBC Sports Network\n\nNBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/knicks/schedule",
-   "location": "Rocket Arena, One Center Court, Cleveland, OH 44115",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-knicks",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "4f08056df3db474b",
-   "title": "Torah with the Roshei Yeshiva",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": "2026-12-21T22:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Torah with the Roshei Yeshiva\nOrganization: STUDENT LIFE\nSubmitter Name: Fine, Azriel\nSubmitter Email: azriel.fine@yu.edu\nEvent Locator: 2026-ABDRSG\n\nTorah with the Roshei Yeshiva",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Lea and Leon Eisenberg Beit Midrash",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "820cc1373f56ddf0",
-   "title": "Chicago Bulls at Miami Heat",
-   "venue": "Miami Heat",
-   "kind": "sports",
-   "start": "2026-12-21T19:30:00-05:00",
-   "end": "2026-12-21T22:30:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/heat/schedule",
-   "location": "Kaseya Center, 601 Biscayne Blvd, Miami, FL 33132",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miami-heat",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "b3180d12b9763659",
-   "title": "Nets Vs Trailblazers",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-21T19:30:00-05:00",
-   "end": "2026-12-21T22:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Nets Vs Trailblazers\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABDZXK\n\nOff campus event to watch the Nets and Trailblazers",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Off Campus",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "39c1e34624b90028",
-   "title": "Portland Trail Blazers at Brooklyn Nets",
-   "venue": "Brooklyn Nets",
-   "kind": "sports",
-   "start": "2026-12-21T19:30:00-05:00",
-   "end": "2026-12-21T22:30:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/nets/schedule",
-   "location": "Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-nets",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "ac863b6baadd9471",
-   "title": "YU Goes to The Movies- Avengers Doomsda|",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-21T19:30:00-05:00",
-   "end": "2026-12-21T23:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: YU Goes to The Movies- Avengers Doomsday\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAHS\n\nAvengers Doomsday",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Off Campus",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "7b36dda8d895b7de",
-   "title": "Student Life Information Session",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-21T20:00:00-05:00",
-   "end": "2026-12-21T21:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Student Life Information Session\nOrganization: ADMISSIONS\nSubmitter Name: Feigenbaum, Dena\nSubmitter Phone: 646-592-4440\nSubmitter Email: dena.feigenbaum@yu.edu\nEvent Locator: 2026-ABDNNC\n\nStudents will have the opportunity to hear from Dr. Jonathan Schwab, Director of Student Life. Dr. Schwab will discuss everything regarding life on campus, from student clubs to Shabbat on Campus to the many different events that are run on an annual basis. This session will include a Q&A.\nRegistration link: Event Registration",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Online Event",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "0413324a67a61d1c",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-21T21:45:00-05:00",
-   "end": "2026-12-22T00:15:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "7ae4e4c885dff1b7",
-   "title": "Minyan & Mocha",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-22T07:00:00-05:00",
-   "end": "2026-12-22T09:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Minyan & Mocha\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABDVJD\n\nGo to aderet el and then grab a cup of joe!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Off Campus",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "01308c6089506f53",
-   "title": "Miami | Claude & Coffee with We Create and Dreamaker",
-   "venue": "Luma Miami",
-   "kind": "community",
-   "start": "2026-12-22T09:00:00-05:00",
-   "end": "2026-12-22T15:00:00-05:00",
-   "all_day": false,
-   "description": "Get up-to-date information at: https://luma.com/claude-il7j\n\nAddress:\nThe DOCK\nMiami, FL\nUnited States\n\nJoin a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!\n\nDesign Your 2027: A Claude Coworking Day\nIn collaboration with We Create and Dreamaker\nDrop in anytime between 9:00 AM and 3:00 PM ET to cowork, build with Claude, and start shaping your 2027. Stay for an hour or stay all day.\nPick one of three prompts from We Create\nDesign your 2027 vision board. Leave with a clear picture of what you want next year to look like.\nBuild your personal…",
-   "url": "https://luma.com/claude-il7j",
-   "location": "The DOCK, 400 NW 26th St, Miami, FL 33127, USA",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "luma-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "9e4c063249d9660e",
-   "title": "Imagined Spaces",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-22T12:00:00-05:00",
-   "end": "2026-12-22T18:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/imagined-spaces/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "240a590156cdefcf",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-22T12:00:00-05:00",
-   "end": "2026-12-22T18:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Beren)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATS\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "1f59b791e3a3d768",
-   "title": "Shape Builders",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-22T12:00:00-05:00",
-   "end": "2026-12-22T18:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/shape-builders/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "ad655d88aec1a71f",
-   "title": "SGC Ambassador Drop-In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-22T12:30:00-05:00",
-   "end": "2026-12-22T17:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATX\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "6cfabb78511c0624",
-   "title": "Open Mic Night",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-22T16:30:00-05:00",
-   "end": "2026-12-22T18:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Open Mic Night\nOrganization: STUDENT LIFE\nSubmitter Name: Isack, Deborah\nSubmitter Email: debbie.isack@yu.edu\nEvent Locator: 2026-ABFABR\n\nCome join the Music Community's Annual Open Mic Night supporting and celebrating student performances!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Schottenstein Center-Theater",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "d7fd88201778bf70",
-   "title": "The Friend's House is Here",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-22T16:30:00-05:00",
-   "end": "2026-12-22T19:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "1bfb22791494187d",
-   "title": "Full Moon Beach Mat Pilates | Miami Beach",
-   "venue": "840 Miami",
-   "kind": "wellness",
-   "start": "2026-12-22T17:30:00-05:00",
-   "end": "2026-12-22T18:15:00-05:00",
-   "all_day": false,
-   "description": "Roll out your mat where the sand meets the ocean. A grounding Mat Pilates session at the Jetty Lifeguard Tower, Miami Beach.",
-   "url": "https://www.eventbrite.com/e/full-moon-beach-mat-pilates-miami-beach-tickets-2006132093094",
-   "location": "Jetty Lifeguard Tower, Jetty Lifeguard Tower, Miami Beach, FL 33139",
-   "price": {
-    "free": false,
-    "min": 0.0,
-    "text": "0.00 USD – 17.00 USD"
-   },
-   "source": "840-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "2d8aab82e32c09de",
-   "title": "Full Moon Beach Mat Pilates, Yoga & Meditation | Miami Beach",
-   "venue": "840 Miami",
-   "kind": "wellness",
-   "start": "2026-12-22T17:30:00-05:00",
-   "end": "2026-12-22T19:50:00-05:00",
-   "all_day": false,
-   "description": "Free beach evening at South Pointe: Mat Pilates, Yoga Flow and Guided Meditation as the full moon rises. All levels welcome.",
-   "url": "https://www.eventbrite.com/e/full-moon-beach-mat-pilates-yoga-meditation-miami-beach-tickets-2005967549941",
-   "location": "Jetty Lifeguard Tower, Jetty Lifeguard Tower, Miami Beach, FL 33139",
-   "price": {
-    "free": false,
-    "min": 0.0,
-    "text": "0.00 USD"
-   },
-   "source": "840-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "03f3528bd579214b",
-   "title": "Chassidus & Dinner",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-22T18:00:00-05:00",
-   "end": "2026-12-22T19:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Chassidus & Dinner\nOrganization: STUDENT LIFE\nSubmitter Name: Isack, Deborah\nSubmitter Email: debbie.isack@yu.edu\nEvent Locator: 2026-ABFCAG\n\nLearn from Ms. Weiszner about Chassidus with dinner",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-215 Lexington-501 Gottesman Board of Trustees Room",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "a92c6b2fabb852c5",
-   "title": "Women in Miami Tech Holiday Happy Hour",
-   "venue": "Refresh Miami",
-   "kind": "tech",
-   "start": "2026-12-22T18:00:00-05:00",
-   "end": "2026-12-22T20:00:00-05:00",
-   "all_day": false,
-   "description": "​Join us for our next Women in Miami Tech Happy Hour, this time to celebrate the holiday season! 🥂\n​Connect with fellow founders, tech professionals and investors. Atmosphere is friendly and casual. Come as you are, bring friends or come alone, stay as little or as long as you like!\n​Big thanks to our partners this month – The LAB Miami for hosting us and Kforce for graciously supplying food and beverages! ❤️\n​About The LAB Miami: Where Miami’s most relentless founders, technical talent, and startup operators come to build.\nAbout Kforce: ​Professional solutions firm that connects businesses…",
-   "url": "https://refreshmiami.com/event/women-in-miami-tech-holiday-happy-hour/",
-   "location": "The LAB Miami, 2750 NW 3rd Ave #24, Miami, FL, 33127, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "refresh-miami",
-   "also_listed_by": [
-    "luma-miami"
-   ],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
    "id": "50528c4756396240",
    "title": "Full Moon Beach Yoga Flow · Miami Beach",
    "venue": "840 Miami",
@@ -811,705 +116,12 @@
    "price": {
     "free": false,
     "min": 0.0,
-    "text": "0.00 USD"
+    "text": "0.00 USD (sold out)"
    },
    "source": "840-miami",
    "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "miami"
-  },
-  {
-   "id": "c7d357a2991ad2f8",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-22T18:45:00-05:00",
-   "end": "2026-12-22T21:15:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "9548ac2ecfa0e26c",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-22T19:00:00-05:00",
-   "end": "2026-12-22T21:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "1c1832acf1fa0e64",
-   "title": "Tuesday Night Live",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-22T19:00:00-05:00",
-   "end": "2026-12-22T22:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Tuesday Night Live\nOrganization: STUDENT LIFE\nSubmitter Name: Fine, Azriel\nSubmitter Email: azriel.fine@yu.edu\nEvent Locator: 2026-ABDRSH\n\nTuesday Night Live",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Lea and Leon Eisenberg Beit Midrash",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "7310ddaaf9fe93fc",
-   "title": "Full Moon Beach Guided Meditation | Miami Beach",
-   "venue": "840 Miami",
-   "kind": "wellness",
-   "start": "2026-12-22T19:05:00-05:00",
-   "end": "2026-12-22T20:00:00-05:00",
-   "all_day": false,
-   "description": "Full Moon Meditation —oceanfront session, lo-fi beats, sea breeze & cosmic reset beneath the Sturgeon Moon on Miami Beach.",
-   "url": "https://www.eventbrite.com/e/full-moon-beach-guided-meditation-miami-beach-tickets-2006742522906",
-   "location": "Jetty Lifeguard Tower, Jetty Lifeguard Tower, Miami Beach, FL 33139",
-   "price": {
-    "free": false,
-    "min": 0.0,
-    "text": "0.00 USD – 17.00 USD"
-   },
-   "source": "840-miami",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "d4df32204065830d",
-   "title": "Krav Maga Session 3",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-22T19:30:00-05:00",
-   "end": "2026-12-22T20:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Krav Maga Session 3\nOrganization: STUDENT LIFE\nSubmitter Name: Isack, Deborah\nSubmitter Email: debbie.isack@yu.edu\nEvent Locator: 2026-ABFBBQ\n\nCome for the third session of Krav Maga",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Koch Auditorium",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "743013b912873918",
-   "title": "OT and PT Club Meeting",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-22T19:30:00-05:00",
-   "end": "2026-12-22T20:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: OT and PT Club Meeting\nOrganization: STUDENT LIFE\nSubmitter Name: Isack, Deborah\nSubmitter Email: debbie.isack@yu.edu\nEvent Locator: 2026-ABFCBL\n\nJoin the Occupational Therapy Club and the Physical Therapy Club for a joint meeting to discuss e verything OT and PT!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-215 Lexington-Yagoda Commons",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "c2eb5496f4d7b334",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-22T21:45:00-05:00",
-   "end": "2026-12-23T00:15:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "d1d4070b17bdeae0",
-   "title": "Shanghai: Christmas and New Year Gala",
-   "venue": "Columbia Business School",
-   "kind": "talks",
-   "start": "2026-12-23T06:00:00-05:00",
-   "end": "2026-12-23T09:00:00-05:00",
-   "all_day": false,
-   "description": "Winter brings new beginnings and warm gatherings. The Alumni Club of Shanghai's Christmas and New Year Party is now open for registration.\nThe Club is looking forward to meeting fellow alumni, reflecting on this year and welcoming the new one.\n\nDate: Wednesay, December 23, 2026\nTime: 07:00 PM - 10:00 PM\nLocation: Ambra Haus, 南京东路123号1层z104、z105, Shanghai China\n\nYou may register here.\n---\nEvent Details: https://groups.gsb.columbia.edu/rsvp?id=157003",
-   "url": "https://groups.gsb.columbia.edu/rsvp?id=157003",
-   "location": "Sign in to download the location",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-columbia-business",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "18f229cc09d14843",
-   "title": "Painting From Sketches: The Modern Still Life (Mornings)",
-   "venue": "Oolite Arts",
-   "kind": "art",
-   "start": "2026-12-23T10:00:00-05:00",
-   "end": "2026-12-23T13:00:00-05:00",
-   "all_day": false,
-   "description": "Two-Day Workshop",
-   "url": "https://oolitearts.org/event/painting-from-sketches-am/",
-   "location": "Oolite Arts, 75 NW 72nd St, Miami",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "oolite",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "098c924d97491a04",
-   "title": "Moonlighter FabLab :",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-23T10:30:00-05:00",
-   "end": "2026-12-23T12:30:00-05:00",
-   "all_day": false,
-   "description": "Quality project-based learning activities that introduce various science concepts for students ages 7-12.\n\nDuring Mad Scientist Sessions, students will:\n\nDive deeper into the scientific method (question, hypothesis, experiment, observe, conclude)\nPractice documentation skills with lab notes, sketches, and data tables\nConduct hands-on chemistry and science experiments\nLearn how real scientists design fair tests and communicate results\nPerfect for curious learners who love to ask “why?”\n\nPrice: $325\nFormat: 8 sessions, Once per week\nTime: 10:30 AM – 12:30 PM\nFall Package (8 Sessions)\nSept 16…",
-   "url": "https://events.miamibeachfl.gov/event/moonlighter-fablab/2026-12-23/",
-   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "19f2a327ca81ac53",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-23T10:30:00-05:00",
-   "end": "2026-12-23T17:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Beren)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATT\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "d2772db9d809fbf3",
-   "title": "Layers and Surfaces",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-23T12:00:00-05:00",
-   "end": "2026-12-23T18:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/layers-and-surfaces/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "13031e80e25a904e",
-   "title": "Material Explanations",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-23T12:00:00-05:00",
-   "end": "2026-12-23T18:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/material-explanations/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "d99c451728a4d69f",
-   "title": "SGC Ambassador Drop-In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-23T12:00:00-05:00",
-   "end": "2026-12-23T19:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATZ\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "4ccd29793dd6f414",
-   "title": "Club Hour Shiur",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-23T14:45:00-05:00",
-   "end": "2026-12-23T15:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Club Hour Shiur\nOrganization: STUDENT LIFE\nSubmitter Name: Fine, Azriel\nSubmitter Email: azriel.fine@yu.edu\nEvent Locator: 2026-ABDRSF\n\nClub Hour Shiur",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Koch Auditorium",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "f179517db1b67f81",
-   "title": "Between Tides in Collins Park",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-23T15:00:00-05:00",
-   "end": "2026-12-23T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-23/",
-   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "43b89d3e43ea7e54",
-   "title": "Miami Art Passport | Miami Art Week",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-23T15:00:00-05:00",
-   "end": "2026-12-23T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-23/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "59c0e14a13e3a596",
-   "title": "The Shop Holiday Pop Up",
-   "venue": "The Bass",
-   "kind": "art",
-   "start": "2026-12-23T15:00:00-05:00",
-   "end": "2026-12-23T20:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://thebass.org/event/the-shop-holiday-pop-up/2026-12-23/",
-   "location": null,
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "the-bass",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "fce64b153963cbc3",
-   "title": "Moonlighter FabLab: Maker Club Afterschool Enrichment - 2026-2027",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-23T15:30:00-05:00",
-   "end": "2026-12-23T16:30:00-05:00",
-   "all_day": false,
-   "description": "Quality project-based learning activities that introduce various STEAM concepts for students ages 7-12.\n\nThis exciting design and engineering club inspires students to pursue futures in science and technology. Students build mechanical, artistic, and engineering skills and learn to act as inventors in their own right. Students keep their inventions and can proudly share their projects with family and friends.\nPrice: $395\nFormat: 4 Packages – 10 Sessions Each\nSchedule: Mondays and Wednesdays from 4:30 pm – 5:30 pm\nAges: Ideal for ages 7–14\nAll Materials Included\nFall Package 1 (10…",
-   "url": "https://events.miamibeachfl.gov/event/moonlighter-fablab-maker-club-afterschool-enrichment-2026-2027/2026-12-23/",
-   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "f1284b83fd0af89b",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-23T16:30:00-05:00",
-   "end": "2026-12-23T19:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "c7da1eaa3cd41534",
-   "title": "Pava Center Speaker Event",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-23T18:00:00-05:00",
-   "end": "2026-12-23T19:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Pava Center Speaker Event - Rabbi Yitzhak Berger\nOrganization: The Pava Center\nSubmitter Name: Weissman, Avital N.\nSubmitter Email: avital.weissman@yu.edu\nEvent Locator: 2026-ABFBRR\n\nRabbi Yitzhak Berger will be leading a discussion with the Pava students about Radak and completing the semester focusing on Radak and his style of Biblical commentary.",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-615 GPATS Classroom",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "1d0185f9207fb5d6",
-   "title": "Quiet Reading Meet Up",
-   "venue": "Club Free Time",
-   "kind": "talks",
-   "start": "2026-12-23T18:00:00-05:00",
-   "end": "2026-12-23T20:00:00-05:00",
-   "all_day": false,
-   "description": "Bring a book or check one out of the library to read to yourself for one hour. After that, spend an hour socializing with those around you!",
-   "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talks-lectures",
-   "location": "New York City ( NYC ), New York, NY",
-   "price": {
-    "free": true,
-    "min": 0.0,
-    "text": "Free"
-   },
-   "source": "nyc-club-free-time",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "c3c5210ef43aa5c5",
-   "title": "History of Halakha",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-23T18:30:00-05:00",
-   "end": "2026-12-23T19:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: History of Halakha\nOrganization: BERNARD REVEL GRADUATE SCHOOL\nSubmitter Name: Twersky, Sara\nSubmitter Phone: 718-644-5975\nSubmitter Email: sara.twersky@yu.edu\nEvent Locator: 2026-ABFABP\n\nThe Bernard Revel Graduate School of Jewish Studies invites you to a lecture:\nHistory of Halakhah from the Middle Ages to Early Modernity\nBy\nDr. Pinchas Roth\nDuring the High Middle Ages (12th-13th centuries), Jewish communities grew across western Europe. One of their most important legacies is the Halakhic literature they produced --- commentaries (including Tosafot), halakhic codes, and…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Gottesman Library-Gottesman 507",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "ab27a0d96393a51e",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-23T19:00:00-05:00",
-   "end": "2026-12-23T21:30:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "0f644bc48411b6c1",
-   "title": "Wednesday Night Torah Programming",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-23T19:00:00-05:00",
-   "end": "2026-12-23T22:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Wednesday Night Torah Programming\nOrganization: STUDENT LIFE\nSubmitter Name: Fine, Azriel\nSubmitter Email: azriel.fine@yu.edu\nEvent Locator: 2026-ABDRSJ\n\nWednesday Night Torah Programming",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Lea and Leon Eisenberg Beit Midrash",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "d26255c7ddd218d2",
-   "title": "Chicago Bulls at Miami Heat",
-   "venue": "Miami Heat",
-   "kind": "sports",
-   "start": "2026-12-23T19:30:00-05:00",
-   "end": "2026-12-23T22:30:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/heat/schedule",
-   "location": "Kaseya Center, 601 Biscayne Blvd, Miami, FL 33132",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miami-heat",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "c97410637c524f7f",
-   "title": "San Antonio Spurs at Brooklyn Nets",
-   "venue": "Brooklyn Nets",
-   "kind": "sports",
-   "start": "2026-12-23T19:30:00-05:00",
-   "end": "2026-12-23T22:30:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/nets/schedule",
-   "location": "Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-nets",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "cdf4afd15cb54963",
-   "title": "The Friend's House is Here",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-23T19:30:00-05:00",
-   "end": "2026-12-23T22:00:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "5f3825ee7cf28c62",
-   "title": "Utah Jazz at New York Knicks",
-   "venue": "New York Knicks",
-   "kind": "sports",
-   "start": "2026-12-23T19:30:00-05:00",
-   "end": "2026-12-23T22:30:00-05:00",
-   "all_day": false,
-   "description": "NBA Schedules brought to you by Don't Double Book Me.",
-   "url": "https://www.nba.com/knicks/schedule",
-   "location": "Madison Square Garden, 7th Ave & 32nd Street, New York, NY 10001",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-knicks",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "297412701801d89b",
-   "title": "SoundScape Cinema Series: Elf",
-   "venue": "City of Miami Beach Arts Calendar",
-   "kind": "art",
-   "start": "2026-12-23T20:00:00-05:00",
-   "end": "2026-12-23T22:00:00-05:00",
-   "all_day": false,
-   "description": "After accidentally falling into Santa Claus’ gift sack, a human baby is raised at the North Pole, growing up to believe he is an elf. Due to his large size, the “elf” causes chaos in Santa’s workshop, forcing Kris Kringle to send him on a mission to find his human roots.\nDirectors – Jon Favreau\nProduction year – 2003\nRating – PG\nRuntime – 97 minutes",
-   "url": "https://events.miamibeachfl.gov/event/elf/",
-   "location": "SoundScape Park, 400 17th Street, Miami Beach, FL, 33139, United States",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "miamibeach-arts",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-11T04:14:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "039677eb5e2db6bc",
-   "title": "DUNE: PART 3",
-   "venue": "O Cinema South Beach",
-   "kind": "film",
-   "start": "2026-12-23T21:45:00-05:00",
-   "end": "2026-12-24T00:15:00-05:00",
-   "all_day": false,
-   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047613~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
-   "url": "https://www.o-cinema.org/events/dune-part-three",
-   "location": "O Cinema South Beach",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "o-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "30242e617dcd8d65",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-24T12:00:00-05:00",
-   "end": "2026-12-24T17:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Beren)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATV\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "5fd4d1e5b3134d60",
-   "title": "SGC Ambassador Drop-In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-24T12:00:00-05:00",
-   "end": "2026-12-24T19:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFAVB\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "nyc"
   },
   {
    "id": "e2d15e4ab2e3318a",
@@ -1518,27 +130,6 @@
    "kind": "film",
    "start": "2026-12-24T12:00:00-05:00",
    "end": "2026-12-24T14:30:00-05:00",
-   "all_day": false,
-   "description": "",
-   "url": "https://gablescinema.com/calendar/",
-   "location": "Coral Gables Art Cinema, 260 Aragon Avenue, Coral Gables, FL",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "gables-cinema",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "miami"
-  },
-  {
-   "id": "b965e87e51ac07ce",
-   "title": "Minotaur",
-   "venue": "Coral Gables Art Cinema",
-   "kind": "film",
-   "start": "2026-12-24T14:15:00-05:00",
-   "end": "2026-12-24T16:45:00-05:00",
    "all_day": false,
    "description": "",
    "url": "https://gablescinema.com/calendar/",
@@ -1635,6 +226,27 @@
    "source": "nyc-yeshiva-u",
    "also_listed_by": [],
    "fetched_at": "2026-12-15T08:22:26+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "23892f397e58c1fd",
+   "title": "Mock Trial Meeting",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2026-12-24T18:00:00-05:00",
+   "end": "2026-12-24T20:00:00-05:00",
+   "all_day": false,
+   "description": "Event Title: Mock Trial Meeting\nOrganization: STUDENT LIFE\nSubmitter Name: Isack, Deborah\nSubmitter Email: debbie.isack@yu.edu\nEvent Locator: 2026-ABFCNQ\n\nMock Trial Meeting",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Wilf-Glueck Center-417",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "nyc"
   },
   {
@@ -2380,7 +992,7 @@
    "start": "2026-12-27T13:00:00-05:00",
    "end": "2026-12-27T16:00:00-05:00",
    "all_day": false,
-   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
+   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nCómo ver en Estados Unidos\nhttps://teamcalendar.com/es-es/nfl/miami-dolphins/2026-12-27-1300-vs-los-angeles-chargers/how-to-watch\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con…",
    "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
    "location": "Hard Rock Stadium",
    "price": {
@@ -2390,7 +1002,7 @@
    },
    "source": "miami-dolphins",
    "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "miami"
   },
   {
@@ -2401,7 +1013,7 @@
    "start": "2026-12-27T13:00:00-05:00",
    "end": "2026-12-27T16:00:00-05:00",
    "all_day": false,
-   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
+   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nCómo ver en Estados Unidos\nhttps://teamcalendar.com/es-es/nfl/new-york-jets/2026-12-27-1300-vs-new-england-patriots/how-to-watch\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con…",
    "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
    "location": "MetLife Stadium",
    "price": {
@@ -2411,7 +1023,7 @@
    },
    "source": "nyc-jets",
    "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "nyc"
   },
   {
@@ -2538,6 +1150,27 @@
    "source": "o-cinema",
    "also_listed_by": [],
    "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "774c9363b2f238e3",
+   "title": "Ocean Drive Music Series Concert",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2026-12-27T17:00:00-05:00",
+   "end": "2026-12-27T19:00:00-05:00",
+   "all_day": false,
+   "description": "Join Ocean Drive on December 27th for a performance featuring Rambling String Band as part of the Ocean Drive Promenade Music Series, a free, weekly concert series presented by the Ocean Drive Association. Pack a picnic blanket or lawn chair to stake out your seat on the lawn. Showtime is at 5:00 PM.\nWith vocals, guitar, banjo, fiddle, mandolin, and bass fiddle, Matthew Sabatella and the Rambling String Band bring to life music that is woven into the fabric of the United States: traditional folk songs, fiddle tunes, old-time country, bluegrass, Appalachian music, ragtime, blues, spirituals…",
+   "url": "https://events.miamibeachfl.gov/event/ocean-drive-music-series-concert/",
+   "location": "1440 Ocean Drive, Miami Beach, FL, 33139, 1440 Ocean Drive, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "miami"
   },
   {
@@ -2753,48 +1386,6 @@
    "city": "miami"
   },
   {
-   "id": "06149c11b0cbef42",
-   "title": "SGC Ambassador Drop In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-28T12:00:00-05:00",
-   "end": "2026-12-28T19:00:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATW\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "3592a3ce99283d34",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-28T12:00:00-05:00",
-   "end": "2026-12-28T16:30:00-05:00",
-   "all_day": false,
-   "description": "Organization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATR\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or actively applying for internships and jobs, we're here…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "nyc"
-  },
-  {
    "id": "7830f26252ca1a43",
    "title": "Tricks of the Eye",
    "venue": "The Bass",
@@ -2949,7 +1540,7 @@
    "start": "2026-12-28T20:15:00-05:00",
    "end": "2026-12-28T23:15:00-05:00",
    "all_day": false,
-   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con clientes y aficionados al deporte de todo el mundo. Escríbeme un correo…",
+   "description": "Pásate a TeamCalendar Pro por 5 US$/mes.\nAsí se quita la marca TeamCalendar del título y se cargan los partidos de todo un año (en lugar de 60 días).\nhttps://TeamCalendar.com/es-es/app/klKzFyQq79\n\nCómo ver en Estados Unidos\nhttps://teamcalendar.com/es-es/nfl/detroit-lions/2026-12-28-2015-vs-new-york-giants/how-to-watch\n\nNOVEDADES - TeamCalendar ya incluye los calendarios de la Premier League inglesa y de las carreras de Formula 1™.\n\nMe llamo Scott Cate y soy el dueño de TeamCalendar, que dirijo desde marzo de 2024. Si tienes preguntas sobre el sitio, dímelo: siempre me alegra hablar con…",
    "url": "https://TeamCalendar.com/es-es/app/klKzFyQq79",
    "location": "Ford Field",
    "price": {
@@ -2959,49 +1550,7 @@
    },
    "source": "nyc-giants",
    "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "503bfe6e1d243c80",
-   "title": "Cram and Crunch Beren",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-28T20:30:00-05:00",
-   "end": "2026-12-28T21:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Cram & Crunch Beren\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABDZJD\n\nCome have a late night treat during finals!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Dining Hall",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "d4d6a5211a8ec4e9",
-   "title": "Cram & Crunch Wilf",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-28T22:00:00-05:00",
-   "end": "2026-12-28T22:59:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Cram & Crunch Wilf\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAGQ\n\nLate night study break!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Rubin Hall-Furman Dining Hall",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-15T08:22:26+00:00",
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "nyc"
   },
   {
@@ -3026,46 +1575,25 @@
    "city": "miami"
   },
   {
-   "id": "d68fc62aa6943b77",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
+   "id": "b3c6daa7877de9c7",
+   "title": "The Language of Color",
+   "venue": "The Bass",
+   "kind": "art",
    "start": "2026-12-29T12:00:00-05:00",
-   "end": "2026-12-29T18:00:00-05:00",
+   "end": "2026-12-29T18:30:00-05:00",
    "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Beren)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATS\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
+   "description": "",
+   "url": "https://thebass.org/event/the-language-of-color/",
+   "location": null,
    "price": {
     "free": null,
     "min": null,
     "text": null
    },
-   "source": "nyc-yeshiva-u",
+   "source": "the-bass",
    "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "bd9d4c2ac8509dc2",
-   "title": "SGC Ambassador Drop-In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-29T12:30:00-05:00",
-   "end": "2026-12-29T17:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATX\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
   },
   {
    "id": "33ae9767fda9ea78",
@@ -3115,7 +1643,7 @@
    "venue": "Club Free Time",
    "kind": "talks",
    "start": "2026-12-29T18:00:00-05:00",
-   "end": "2026-12-29T19:30:00-05:00",
+   "end": null,
    "all_day": false,
    "description": "You are invited to discuss The Mistletoe Murder by PD James. To miss this would be a crime.About the book: Four previously uncollected stories from one of the great mystery writers of our time (two of which feature the young Adam Dalgliesh). A \"pedantic, respectable, censorious\" clerk's secret taste for pornography is only the first reason he finds for not coming forward as a witness to a murder. A best-selling crime novelist describes the crime she herself was involved in fifty years earlier. Dalgliesh's godfather implores him to reinvestigate a notorious murder that might ease the…",
    "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talks-lectures",
@@ -3127,7 +1655,7 @@
    },
    "source": "nyc-club-free-time",
    "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "nyc"
   },
   {
@@ -3215,27 +1743,6 @@
    "city": "miami"
   },
   {
-   "id": "4e64db71e228650e",
-   "title": "Cram and Crunch Beren",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-29T20:30:00-05:00",
-   "end": "2026-12-29T21:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Cram & Crunch Beren\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABDZJD\n\nCome have a late night treat during finals!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Dining Hall",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
-  },
-  {
    "id": "4d7006b239b30f09",
    "title": "Brooklyn Nets at Portland Trail Blazers",
    "venue": "Brooklyn Nets",
@@ -3257,16 +1764,16 @@
    "city": "nyc"
   },
   {
-   "id": "11bf26a135c6169e",
-   "title": "Cram & Crunch Wilf",
+   "id": "dc1f8f0fd5d37531",
+   "title": "Wilf Dodgeball Night",
    "venue": "Yeshiva University",
    "kind": "talks",
-   "start": "2026-12-29T22:00:00-05:00",
-   "end": "2026-12-29T22:59:00-05:00",
+   "start": "2026-12-29T22:30:00-05:00",
+   "end": "2026-12-29T23:30:00-05:00",
    "all_day": false,
-   "description": "Event Title: Cram & Crunch Wilf\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAGQ\n\nLate night study break!",
+   "description": "Event Title: Wilf Dodgeball Night\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFCRL\n\nWilf Dodgeball night in the MSAC!",
    "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Rubin Hall-Furman Dining Hall",
+   "location": "Wilf-Max Stern Athletic Center-Gym",
    "price": {
     "free": null,
     "min": null,
@@ -3274,7 +1781,7 @@
    },
    "source": "nyc-yeshiva-u",
    "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "nyc"
   },
   {
@@ -3299,46 +1806,46 @@
    "city": "miami"
   },
   {
-   "id": "ac04f03e0a283b81",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-30T10:30:00-05:00",
-   "end": "2026-12-30T17:30:00-05:00",
+   "id": "e3b9fedd9f4aedb9",
+   "title": "Movement in Art",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-30T12:00:00-05:00",
+   "end": "2026-12-30T18:30:00-05:00",
    "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Beren)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATT\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
+   "description": "",
+   "url": "https://thebass.org/event/movement-in-art/",
+   "location": null,
    "price": {
     "free": null,
     "min": null,
     "text": null
    },
-   "source": "nyc-yeshiva-u",
+   "source": "the-bass",
    "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
   },
   {
-   "id": "b9923ee717cbfadf",
-   "title": "SGC Ambassador Drop-In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
+   "id": "24d39905b6f72937",
+   "title": "Paying With Scale",
+   "venue": "The Bass",
+   "kind": "art",
    "start": "2026-12-30T12:00:00-05:00",
-   "end": "2026-12-30T19:30:00-05:00",
+   "end": "2026-12-30T18:30:00-05:00",
    "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATZ\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
+   "description": "",
+   "url": "https://thebass.org/event/paying-with-scale/",
+   "location": null,
    "price": {
     "free": null,
     "min": null,
     "text": null
    },
-   "source": "nyc-yeshiva-u",
+   "source": "the-bass",
    "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
   },
   {
    "id": "822782d27efa138b",
@@ -3362,6 +1869,27 @@
    "city": "miami"
   },
   {
+   "id": "ee1909ddbef212e8",
+   "title": "Between Tides in Collins Park",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-30T15:00:00-05:00",
+   "end": "2026-12-30T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-30/",
+   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
    "id": "833156842dd20d9f",
    "title": "Curator’s Tour of The Invention of Park Avenue",
    "venue": "The Skyscraper Museum",
@@ -3381,6 +1909,27 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-17T17:08:07+00:00",
    "city": "nyc"
+  },
+  {
+   "id": "ac21ad5d0ed2b14b",
+   "title": "Miami Art Passport | Miami Art Week",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-30T15:00:00-05:00",
+   "end": "2026-12-30T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-30/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
   },
   {
    "id": "c8cf2d39bb74df72",
@@ -3446,6 +1995,27 @@
    "city": "nyc"
   },
   {
+   "id": "14869eedac7175c1",
+   "title": "Fort Lauderdale Las Olas Rooftop EVO VC & Startups Social🍸🎉",
+   "venue": "Refresh Miami",
+   "kind": "tech",
+   "start": "2026-12-30T19:00:00-05:00",
+   "end": "2026-12-30T22:00:00-05:00",
+   "all_day": false,
+   "description": "Join us for the Las Olas Rooftop EVO Investors & Tech Founders Social🍸🎉 RSVP (free, host approval required): https://luma.com/4l337tjc\n​Build. Connect. Scale.\n​It’s a room full of builders – founders, investors- want to create something that matters. You’ll meet people who speak your language – Tech growth, capital, innovation.\nYou’ll leave with connections, clarity, and energy to take your startup to the next level.\n​EVO VC & Startups isn’t just an event – it’s a movement. A global ecosystem where investors, founders, micro-cap companies, and deep tech pioneers – including quantum innovators…",
+   "url": "https://refreshmiami.com/event/fort-lauderdale-las-olas-rooftop-evo-vc-startups-social%f0%9f%8d%b8%f0%9f%8e%89-2/",
+   "location": "Rooftop @1WLO, 1 W Las Olas Blvd #700, Fort Lauderdale, FL, 33301, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "refresh-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
    "id": "7cd5d7f723beea7a",
    "title": "The Debut",
    "venue": "Coral Gables Art Cinema",
@@ -3488,27 +2058,6 @@
    "city": "nyc"
   },
   {
-   "id": "152b5c4f6edee1ea",
-   "title": "Cram and Crunch Beren",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-30T20:30:00-05:00",
-   "end": "2026-12-30T21:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Cram & Crunch Beren\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABDZJD\n\nCome have a late night treat during finals!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Dining Hall",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
-  },
-  {
    "id": "4960315d6fb64a87",
    "title": "New York Knicks at Utah Jazz",
    "venue": "New York Knicks",
@@ -3530,67 +2079,25 @@
    "city": "nyc"
   },
   {
-   "id": "1422d137977e2504",
-   "title": "Cram & Crunch Wilf",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-30T22:00:00-05:00",
-   "end": "2026-12-30T22:59:00-05:00",
+   "id": "69ce071150735518",
+   "title": "The Last Sunrise of 2026 · Yoga Flow & Guided Meditation",
+   "venue": "840 Miami",
+   "kind": "wellness",
+   "start": "2026-12-31T06:30:00-05:00",
+   "end": "2026-12-31T08:00:00-05:00",
    "all_day": false,
-   "description": "Event Title: Cram & Crunch Wilf\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAGQ\n\nLate night study break!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Rubin Hall-Furman Dining Hall",
+   "description": "Presented by Cosmas Title Group",
+   "url": "https://www.eventbrite.com/e/the-last-sunrise-of-2026-yoga-flow-guided-meditation-tickets-2007690621695",
+   "location": "Jetty Lifeguard Tower, 1 Washington Avenue, Miami Beach, FL 33139",
    "price": {
-    "free": null,
-    "min": null,
-    "text": null
+    "free": true,
+    "min": 0.0,
+    "text": "Free"
    },
-   "source": "nyc-yeshiva-u",
+   "source": "840-miami",
    "also_listed_by": [],
-   "fetched_at": "2026-12-17T17:08:07+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "734bd868cc3d9776",
-   "title": "SGC Ambassador Drop-In Hours (Beren)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-31T12:00:00-05:00",
-   "end": "2026-12-31T17:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Beren)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFATV\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Lobby",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "nyc"
-  },
-  {
-   "id": "a44e33528f00e446",
-   "title": "SGC Ambassador Drop-In Hours (Wilf)",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-31T12:00:00-05:00",
-   "end": "2026-12-31T19:30:00-05:00",
-   "all_day": false,
-   "description": "Event Title: SGC Ambassador Drop-In Hours (Wilf)\nOrganization: Shevet Glaubach Center\nSubmitter Name: Shamilov, Michael\nSubmitter Email: michael.shamilov@yu.edu\nEvent Locator: 2026-ABFAVB\n\nLooking for quick career guidance? Stop by the SGC Ambassador Drop-In Hours to receive peer-to-peer support with your resume, LinkedIn profile, and career-related questions.\nOur SGC Ambassadors are trained student leaders who can help you navigate career resources, strengthen your professional materials, and prepare for your next steps.\nWhether you're just beginning to explore career opportunities or…",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Max Stern Athletic Center-Rubin Hall Upper Lounge",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "nyc"
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
   },
   {
    "id": "9ef90e2dc1a1dbff",
@@ -3614,6 +2121,48 @@
    "city": "miami"
   },
   {
+   "id": "94372c2987fc8334",
+   "title": "Between Tides in Collins Park",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-31T15:00:00-05:00",
+   "end": "2026-12-31T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/between-tides-in-collins-park/2026-12-31/",
+   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "6440e3d82f039e23",
+   "title": "Miami Art Passport | Miami Art Week",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2026-12-31T15:00:00-05:00",
+   "end": "2026-12-31T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/miami-art-passport-miami-art-week-2/2026-12-31/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
    "id": "93ddd9ddb7f7cd29",
    "title": "The Debut",
    "venue": "Coral Gables Art Cinema",
@@ -3633,6 +2182,27 @@
    "also_listed_by": [],
    "fetched_at": "2026-12-21T20:06:34+00:00",
    "city": "miami"
+  },
+  {
+   "id": "4961f64501d3b285",
+   "title": "An Evening of Study on the Genizah and the Geonim",
+   "venue": "Jewish Theological Seminary (JTS)",
+   "kind": "talks",
+   "start": "2026-12-31T17:30:00-05:00",
+   "end": "2026-12-31T20:30:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://www.jtsa.edu/event/evening-study-genizah-geonim/",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-jts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
   },
   {
    "id": "884da647af1753e2",
@@ -3782,27 +2352,6 @@
    "city": "miami"
   },
   {
-   "id": "c036d805039c57de",
-   "title": "Cram & Crunch Wilf",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2026-12-31T22:00:00-05:00",
-   "end": "2026-12-31T22:59:00-05:00",
-   "all_day": false,
-   "description": "Event Title: Cram & Crunch Wilf\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAGQ\n\nLate night study break!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Rubin Hall-Furman Dining Hall",
-   "price": {
-    "free": null,
-    "min": null,
-    "text": null
-   },
-   "source": "nyc-yeshiva-u",
-   "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
-   "city": "nyc"
-  },
-  {
    "id": "14f8a179711758f7",
    "title": "Miami Beach New Year's Day Celebration",
    "venue": "City of Miami Beach Arts Calendar",
@@ -3845,6 +2394,27 @@
    "city": "miami"
   },
   {
+   "id": "96597f70577b1a3e",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-01T19:00:00-05:00",
+   "end": "2027-01-01T21:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
    "id": "3ccbd9d49a836ded",
    "title": "Lettuce",
    "venue": "Miami Beach Bandshell",
@@ -3863,6 +2433,27 @@
    "source": "bandshell",
    "also_listed_by": [],
    "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "51efcc0bf3671d8f",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-01T21:15:00-05:00",
+   "end": "2027-01-01T23:45:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "miami"
   },
   {
@@ -3929,6 +2520,69 @@
    "city": "miami"
   },
   {
+   "id": "6f2b541f877ed35c",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-02T13:30:00-05:00",
+   "end": "2027-01-02T16:00:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "3a8524c042d17649",
+   "title": "Between Tides in Collins Park",
+   "venue": "The Bass",
+   "kind": "art",
+   "start": "2027-01-02T15:00:00-05:00",
+   "end": "2027-01-02T20:00:00-05:00",
+   "all_day": false,
+   "description": "",
+   "url": "https://thebass.org/event/between-tides-in-collins-park/2027-01-02/",
+   "location": "Collins Park, 2100 Collins Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "the-bass",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "e26d1cf9aa951ad9",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-02T15:45:00-05:00",
+   "end": "2027-01-02T18:15:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
    "id": "b6d3b9b70b5c6bec",
    "title": "New York Knicks at Denver Nuggets (NBA TV)",
    "venue": "New York Knicks",
@@ -3950,6 +2604,27 @@
    "city": "nyc"
   },
   {
+   "id": "47a0cb5f8e8d35e0",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-02T18:00:00-05:00",
+   "end": "2027-01-02T20:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
    "id": "62b1f16adb0b0db1",
    "title": "Miami Heat at New Orleans Pelicans",
    "venue": "Miami Heat",
@@ -3968,6 +2643,27 @@
    "source": "miami-heat",
    "also_listed_by": [],
    "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "5e467f71c58a4cc6",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-02T20:15:00-05:00",
+   "end": "2027-01-02T22:45:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "miami"
   },
   {
@@ -4097,6 +2793,48 @@
    "city": "nyc"
   },
   {
+   "id": "631c6b260c6b2894",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-03T13:30:00-05:00",
+   "end": "2027-01-03T16:00:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "cbd1add715b2e53d",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-03T15:45:00-05:00",
+   "end": "2027-01-03T18:15:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
    "id": "69d27345b23fb429",
    "title": "Cuerda & Clave at The Betsy Piano Bar",
    "venue": "City of Miami Beach Arts Calendar",
@@ -4115,6 +2853,27 @@
    "source": "miamibeach-arts",
    "also_listed_by": [],
    "fetched_at": "2026-12-21T05:31:40+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "672014674266ab8a",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-03T18:00:00-05:00",
+   "end": "2027-01-03T20:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "miami"
   },
   {
@@ -4139,37 +2898,163 @@
    "city": "miami"
   },
   {
-   "id": "464e435b8b3ad923",
-   "title": "Cram and Crunch Beren",
-   "venue": "Yeshiva University",
-   "kind": "talks",
-   "start": "2027-01-03T20:30:00-05:00",
-   "end": "2027-01-03T21:30:00-05:00",
+   "id": "3c4537faec7d4564",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-03T20:15:00-05:00",
+   "end": "2027-01-03T22:45:00-05:00",
    "all_day": false,
-   "description": "Event Title: Cram & Crunch Beren\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABDZJD\n\nCome have a late night treat during finals!",
-   "url": "https://www.yu.edu/events/all",
-   "location": "Beren-245 Lexington-Kushner Dining Hall",
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
    "price": {
     "free": null,
     "min": null,
     "text": null
    },
-   "source": "nyc-yeshiva-u",
+   "source": "o-cinema",
    "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "6caec05b4edbe1fd",
+   "title": "Bead-Making with Wire, Paper & Fabric Workshop",
+   "venue": "92nd Street Y (92NY)",
+   "kind": "talks",
+   "start": "2027-01-04T10:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "description": "",
+   "url": "https://www.92ny.org/class/bead-making-with-wire-paper-fabric-workshop",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-92ny",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "nyc"
   },
   {
-   "id": "1be8dd9a6efb60e0",
-   "title": "Cram & Crunch Wilf",
+   "id": "eaf1f8b716ab21e2",
+   "title": "Ceramics All Access Open Studio Week",
+   "venue": "92nd Street Y (92NY)",
+   "kind": "talks",
+   "start": "2027-01-04T10:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "description": "",
+   "url": "https://www.92ny.org/class/ceramics-all-access-open-studio-week",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-92ny",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "f0d24ffb97e7a825",
+   "title": "Moonlighter FabLab: Homeschool STEAM Sessions - 2026-2027",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-04T10:30:00-05:00",
+   "end": "2027-01-04T12:30:00-05:00",
+   "all_day": false,
+   "description": "Supplement your homeschooling with quality project-based learning activities that introduce STEAM concepts for students ages 7-12.\n\nStudents will explore STEAM concepts, work on guided projects, share their progress, and learn how to reflect and document their work like real makers.\nStudents may bring a small snack for our short break periods; however, full lunches should not be brought to class.\nPrice: $425\nFormat: 6 sessions per package, once a week on Mondays (excluding holidays)\nTime: 10:30 AM – 1:30 PM\nFall Package 1 – (6 Sessions)\nSept 14, Sept 21, Sept 28, Oct 5, Oct 12, Oct 19\nFall…",
+   "url": "https://events.miamibeachfl.gov/event/homeschool-steam-sessions-2026-2027/2027-01-04/",
+   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "09377acdae2eaa48",
+   "title": "Moonlighter FabLab: Maker Club Afterschool Enrichment - 2026-2027",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-04T15:30:00-05:00",
+   "end": "2027-01-04T16:30:00-05:00",
+   "all_day": false,
+   "description": "Quality project-based learning activities that introduce various STEAM concepts for students ages 7-12.\n\nThis exciting design and engineering club inspires students to pursue futures in science and technology. Students build mechanical, artistic, and engineering skills and learn to act as inventors in their own right. Students keep their inventions and can proudly share their projects with family and friends.\nPrice: $395\nFormat: 4 Packages – 10 Sessions Each\nSchedule: Mondays and Wednesdays from 4:30 pm – 5:30 pm\nAges: Ideal for ages 7–14\nAll Materials Included\nFall Package 1 (10…",
+   "url": "https://events.miamibeachfl.gov/event/moonlighter-fablab-maker-club-afterschool-enrichment-2026-2027/2027-01-04/",
+   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "a32be2faf33841ad",
+   "title": "Miami Writers Workshop: Critique Circle with R. M. Romero",
+   "venue": "Books & Books",
+   "kind": "talks",
+   "start": "2027-01-04T18:30:00-05:00",
+   "end": "2027-01-04T21:30:00-05:00",
+   "all_day": false,
+   "description": "Join us at Books & Books in Coral Gables with international best selling author R. M Romero for an evening of writing craft & community!",
+   "url": "https://www.eventbrite.com/e/miami-writers-workshop-critique-circle-with-r-m-romero-tickets-2005420939013",
+   "location": "Books & Books, 265 Aragon Avenue, Coral Gables, FL 33134",
+   "price": {
+    "free": false,
+    "min": 17.91,
+    "text": "17.91 USD"
+   },
+   "source": "books-and-books",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "4251c7a34ea764e2",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-04T19:00:00-05:00",
+   "end": "2027-01-04T21:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "b45d9360e884cc7c",
+   "title": "Torah with the Roshei Yeshiva",
    "venue": "Yeshiva University",
    "kind": "talks",
-   "start": "2027-01-03T22:00:00-05:00",
-   "end": "2027-01-03T22:59:00-05:00",
+   "start": "2027-01-04T19:00:00-05:00",
+   "end": "2027-01-04T22:00:00-05:00",
    "all_day": false,
-   "description": "Event Title: Cram & Crunch Wilf\nOrganization: STUDENT LIFE\nSubmitter Name: Reichenberg, Alana\nSubmitter Email: alana.reichenberg@yu.edu\nEvent Locator: 2026-ABFAGQ\n\nLate night study break!",
+   "description": "Event Title: Torah with the Roshei Yeshiva\nOrganization: STUDENT LIFE\nSubmitter Name: Fine, Azriel\nSubmitter Email: azriel.fine@yu.edu\nEvent Locator: 2026-ABDRSG\n\nTorah with the Roshei Yeshiva",
    "url": "https://www.yu.edu/events/all",
-   "location": "Wilf-Rubin Hall-Furman Dining Hall",
+   "location": "Beren-245 Lexington-Lea and Leon Eisenberg Beit Midrash",
    "price": {
     "free": null,
     "min": null,
@@ -4177,7 +3062,616 @@
    },
    "source": "nyc-yeshiva-u",
    "also_listed_by": [],
-   "fetched_at": "2026-12-21T05:31:40+00:00",
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "f25e31f9774f8b9a",
+   "title": "Brooklyn Nets at Utah Jazz",
+   "venue": "Brooklyn Nets",
+   "kind": "sports",
+   "start": "2027-01-04T21:00:00-05:00",
+   "end": "2027-01-05T00:00:00-05:00",
+   "all_day": false,
+   "description": "NBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/nets/schedule",
+   "location": "Delta Center, 301 W. South Temple, Salt Lake City, UT 84101",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-nets",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "a36ced49e93f9dd5",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-04T21:15:00-05:00",
+   "end": "2027-01-04T23:45:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "6097af15e0713c4b",
+   "title": "New York Knicks at Portland Trail Blazers",
+   "venue": "New York Knicks",
+   "kind": "sports",
+   "start": "2027-01-04T22:00:00-05:00",
+   "end": "2027-01-05T01:00:00-05:00",
+   "all_day": false,
+   "description": "NBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/knicks/schedule",
+   "location": "Moda Center, One Center Court, Suite 100, Portland, OR 97227",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-knicks",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "5ff9fa05900b91c1",
+   "title": "Miami Made Thrive Together Tuesday",
+   "venue": "Refresh Miami",
+   "kind": "tech",
+   "start": "2027-01-05T07:30:00-05:00",
+   "end": "2027-01-05T10:30:00-05:00",
+   "all_day": false,
+   "description": "Join us for an inspiring event where Miami entrepreneurs and Founders connect deeper and support each other. Thrive Together Tuesday!\n-Connect with high level Miami Founders, entrepreneurs and Startups!\n-Celebrate wins, and share your breakthrough story!\n-Mastermind and brainstorm ways to grow your business!\n-Cultivate Inspiration! Each month we have a different theme, with a Founder leading a talk. Their “Founder Story” will allow you to learn and expand your knowledge through their unique experience, valuable insights and resources!\n-Gain the support and collaboration within the Miami…",
+   "url": "https://refreshmiami.com/event/miami-made-thrive-together-tuesday-23/",
+   "location": "Glassbox Ironside, 7520 NE 4th Ct, Miami, Florida, 33138",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "refresh-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "baff5fe7a8a0a8a6",
+   "title": "Josu De Solaun in Recital – Piano Masters in Miami Beach",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-05T08:00:00-05:00",
+   "end": "2027-01-05T17:00:00-05:00",
+   "all_day": false,
+   "description": "Piano recital by Josu De Solaun. De Solaun is the only Spanish pianist ever to win both the Enescu and the Iturbi international competitions, and has performed as recitalist, chamber musician and concerto soloist across Europe, Asia and the Americas. Free admission, first-come, first-served. These concerts are made possible thanks to the support of the City of Miami Beach. Part of Piano Masters in Miami Beach, a series of free recitals presented by the Miami International Piano Festival at the Miami Beach Woman’s Club (2401 Pine Tree Dr): Jan 5–10 at 7:00 PM, and the Students’ Recitals on Jan…",
+   "url": "https://events.miamibeachfl.gov/event/josu-de-solaun-in-recital-piano-masters-in-miami-beach/",
+   "location": "Miami Beach Women’s Club, 2401 Pine Tree Drive, Miami Beach, FL, 33140, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "5f1b5ac623198e23",
+   "title": "Curator Discusses Orientalism in Art in a Landmark Museum",
+   "venue": "Club Free Time",
+   "kind": "talks",
+   "start": "2027-01-05T15:00:00-05:00",
+   "end": "2027-01-05T15:30:00-05:00",
+   "all_day": false,
+   "description": "Museum experts, including curators, conservators, scientists, and scholars, lead a deep dive into a selection of exhibition objects in the galleries. Hear new insights and untold stories from museum insiders and take a closer look at the works of art. You'll also have the opportunity to ask questions.This talk features: Asher Miller, Eugene V. Thaw Curator of European Paintings, Department of European Paintings, The Met",
+   "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talks-lectures",
+   "location": "New York City ( NYC ), New York, NY",
+   "price": {
+    "free": true,
+    "min": 0.0,
+    "text": "Free"
+   },
+   "source": "nyc-club-free-time",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "94c68d82c0308117",
+   "title": "South Miami Tech Tuesdays - presented by Purple Horizons",
+   "venue": "Refresh Miami",
+   "kind": "tech",
+   "start": "2027-01-05T18:00:00-05:00",
+   "end": "2027-01-05T21:00:00-05:00",
+   "all_day": false,
+   "description": "Gear up for a tech-tastic time at South Miami’s Tech Tuesday! Hosted by the unbeatable team at Purple Horizons, Ralph Quintero and Gianni D’Alerta , we’re shaking up Miami’s tech scene down south. Join us for an electrifying evening of networking, tech chatter, and good times in the heart of South Miami. The action starts at 6:00 PM and rolls on until 9:00 PM, with a splash of karaoke at 10pm!\n​​Bougainvillea’s charming atmosphere is the ultimate backdrop for mingling with Miami’s tech crowd. Whether you’re a tech guru or just tech-curious, Bougie’s Tech Tuesday is your hotspot. Come grab a…",
+   "url": "https://refreshmiami.com/event/south-miami-tech-tuesdays-presented-by-purple-horizons/2027-01-05/",
+   "location": "Bougainvillea’s Old Florida Tavern, 7221 SW 58th Ave, South Miami, FL, 33143, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "refresh-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "018ce131d415df70",
+   "title": "hack night v0.200 - Wynwood",
+   "venue": "Hello Miami",
+   "kind": "tech",
+   "start": "2027-01-05T18:30:00-05:00",
+   "end": "2027-01-06T01:00:00-05:00",
+   "all_day": false,
+   "description": "Get up-to-date information at: https://luma.com/86ni1zry\n\nAddress:\nThe DOCK, 400 NW 26th St, Miami\n\nHosted by Alie Gonzalez-Guyon & 3 others",
+   "url": "https://luma.com/86ni1zry",
+   "location": "The DOCK, 400 NW 26th St, Miami",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "hello-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "403160c16c98151b",
+   "title": "YUHSB Annual Dinner of Tribute",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2027-01-05T18:30:00-05:00",
+   "end": "2027-01-05T22:00:00-05:00",
+   "all_day": false,
+   "description": "Event Title: YUHSB Annual Dinner of Tribute\nOrganization: INSTITUTIONAL ADVANCEMENT\nSubmitter Name: Luft, Denise\nSubmitter Email: denise.luft@yu.edu\nLocation: Off-Campus Location Address:: Marina del Ray\nEvent Locator: 2026-ABDVDJ\n\nYUHSB Annual Dinner of Tribute",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Off Campus",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "1844d26c07435855",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-05T19:00:00-05:00",
+   "end": "2027-01-05T21:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "964eba075bde46cd",
+   "title": "The Interrogation of Saddam Hussein | An Evening with George Piro",
+   "venue": "Books & Books",
+   "kind": "talks",
+   "start": "2027-01-05T19:00:00-05:00",
+   "end": "2027-01-05T20:00:00-05:00",
+   "all_day": false,
+   "description": "Join us for an evening with former FBI agent George Piro, discussing his recently released book, THE INTERROGATION OF SADDAM HUSSEIN.",
+   "url": "https://www.eventbrite.com/e/the-interrogation-of-saddam-hussein-an-evening-with-george-piro-tickets-2003930578304",
+   "location": "Books & Books, 265 Aragon Avenue, Coral Gables, FL 33134",
+   "price": {
+    "free": true,
+    "min": 0.0,
+    "text": "Free"
+   },
+   "source": "books-and-books",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "5290670b2c4ea956",
+   "title": "Tuesday Night Live",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2027-01-05T19:00:00-05:00",
+   "end": "2027-01-05T22:00:00-05:00",
+   "all_day": false,
+   "description": "Event Title: Tuesday Night Live\nOrganization: STUDENT LIFE\nSubmitter Name: Fine, Azriel\nSubmitter Email: azriel.fine@yu.edu\nEvent Locator: 2026-ABDRSH\n\nTuesday Night Live",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Beren-245 Lexington-Lea and Leon Eisenberg Beit Midrash",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "ac7dd2c073255128",
+   "title": "Memphis Grizzlies at Miami Heat",
+   "venue": "Miami Heat",
+   "kind": "sports",
+   "start": "2027-01-05T19:30:00-05:00",
+   "end": "2027-01-05T22:30:00-05:00",
+   "all_day": false,
+   "description": "NBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/heat/schedule",
+   "location": "Kaseya Center, 601 Biscayne Blvd, Miami, FL 33132",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miami-heat",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "d6682a3306cde360",
+   "title": "Financing Your College Education",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2027-01-05T20:00:00-05:00",
+   "end": "2027-01-05T21:00:00-05:00",
+   "all_day": false,
+   "description": "Event Title: Financing Your College Education\nOrganization: ADMISSIONS\nSubmitter Name: Feigenbaum, Dena\nSubmitter Phone: 646-592-4440\nSubmitter Email: dena.feigenbaum@yu.edu\nEvent Locator: 2026-ABDNGX\n\nJoin Robert Friedman, University Director of Student Finance, for an informative session on financing a Yeshiva University education. Robert will explain the financial aid process, including the FAFSA, how to understand your YU financial aid package, and the resources available to help families navigate the cost of college with confidence.\nThe session will conclude with a Q&A.\nRegistration…",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Online Event",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "a3605761ae264aa8",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-05T21:15:00-05:00",
+   "end": "2027-01-05T23:45:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "b25258c7a7aa4d89",
+   "title": "Moonlighter FabLab :",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-06T10:30:00-05:00",
+   "end": "2027-01-06T12:30:00-05:00",
+   "all_day": false,
+   "description": "Quality project-based learning activities that introduce various science concepts for students ages 7-12.\n\nDuring Mad Scientist Sessions, students will:\n\nDive deeper into the scientific method (question, hypothesis, experiment, observe, conclude)\nPractice documentation skills with lab notes, sketches, and data tables\nConduct hands-on chemistry and science experiments\nLearn how real scientists design fair tests and communicate results\nPerfect for curious learners who love to ask “why?”\n\nPrice: $325\nFormat: 8 sessions, Once per week\nTime: 10:30 AM – 12:30 PM\nFall Package (8 Sessions)\nSept 16…",
+   "url": "https://events.miamibeachfl.gov/event/moonlighter-fablab/2027-01-06/",
+   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "f6f308a5287bd485",
+   "title": "Ask Rabbi David: An Open Conversation with Rabbi David Ingber",
+   "venue": "92nd Street Y (92NY)",
+   "kind": "talks",
+   "start": "2027-01-06T12:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "description": "",
+   "url": "https://www.92ny.org/class/ask-rabbi-david-an-open-conversation-with-rabbi-david-ingber",
+   "location": null,
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-92ny",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "3dbcc51d79f9dc23",
+   "title": "Russian Lessons on Antisemitism",
+   "venue": "YIVO Institute for Jewish Research",
+   "kind": "talks",
+   "start": "2027-01-06T13:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "description": "",
+   "url": "https://yivo.org/WP2027-Keynote",
+   "location": "YIVO, 15 W 16th St, New York",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yivo",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "5f22a19adb9a619a",
+   "title": "Russian Lessons on Antisemitism - Live on Zoom",
+   "venue": "Center for Jewish History",
+   "kind": "talks",
+   "start": "2027-01-06T13:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "description": "",
+   "url": "https://programs.cjh.org/event/russian-lessons-2027-01-06",
+   "location": "Center for Jewish History, 15 W 16th St, New York",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-cjh",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "53d0f080a177f866",
+   "title": "WSSW SGA Meeting",
+   "venue": "Yeshiva University",
+   "kind": "talks",
+   "start": "2027-01-06T13:00:00-05:00",
+   "end": "2027-01-06T14:00:00-05:00",
+   "all_day": false,
+   "description": "Organization: WURZWEILER SCHOOL OF SOCIAL WORK\nSubmitter Name: Finkelstein, Mindy\nSubmitter Email: mindy.finkelstein@yu.edu\nEvent Locator: 2026-ABDTSL\n\nThe WURZWEILER SCHOOL OF SOCIAL WORK STUDENT GOVERNMENT ASSOCIATION\nOpen Meetings for ALL Students\n\nLearn about the Student Government Association, share your ideas, connect with other students, and explore ways to get involved in the Wurzweiler community.\nOpen Meeting Dates for 2026-2027 Academic Year:\n9/16/26, 10/14/26, 11/4/26, 12/2/26, 1/6/27, 2/3/27, 3/10/27, 4/7/27, 5/19/27,\nJoin Us on Zoom- ZOOM link provided in email from…",
+   "url": "https://www.yu.edu/events/all",
+   "location": "Online Event",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-yeshiva-u",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "f6e3741f2586dd6a",
+   "title": "Moonlighter FabLab: Maker Club Afterschool Enrichment - 2026-2027",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-06T15:30:00-05:00",
+   "end": "2027-01-06T16:30:00-05:00",
+   "all_day": false,
+   "description": "Quality project-based learning activities that introduce various STEAM concepts for students ages 7-12.\n\nThis exciting design and engineering club inspires students to pursue futures in science and technology. Students build mechanical, artistic, and engineering skills and learn to act as inventors in their own right. Students keep their inventions and can proudly share their projects with family and friends.\nPrice: $395\nFormat: 4 Packages – 10 Sessions Each\nSchedule: Mondays and Wednesdays from 4:30 pm – 5:30 pm\nAges: Ideal for ages 7–14\nAll Materials Included\nFall Package 1 (10…",
+   "url": "https://events.miamibeachfl.gov/event/moonlighter-fablab-maker-club-afterschool-enrichment-2026-2027/2027-01-06/",
+   "location": "Moonlighter FabLab, 1661 Pennsylvania Ave, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "f9ea027207ff11b9",
+   "title": "Autonomous Vehicles in South Florida",
+   "venue": "Refresh Miami",
+   "kind": "tech",
+   "start": "2027-01-06T18:00:00-05:00",
+   "end": "2027-01-06T21:00:00-05:00",
+   "all_day": false,
+   "description": "Autonomous vehicles are not a someday thing in South Florida. Robotaxis are carrying riders in Miami, delivery robots are rolling through Brickell and Miami Beach, and Boca Raton is running a self driving shuttle pilot in Mizner Park. Florida has allowed fully autonomous vehicles on its roads since 2019, and the people building and running them are here now.\n​This evening is about mapping Florida’s autonomous vehicle landscape and getting the people behind it into one room. We’ll look at what it actually takes to keep a driverless fleet charged, cleaned and on the road, how robots handle…",
+   "url": "https://refreshmiami.com/event/autonomous-vehicles-in-south-florida/",
+   "location": "General Provision Downtown, 300 SW 1st Ave #155, Fort Lauderdale, FL, 33301, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "refresh-miami",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "75d05be41d2664c9",
+   "title": "Quiet Reading Meet Up",
+   "venue": "Club Free Time",
+   "kind": "talks",
+   "start": "2027-01-06T18:00:00-05:00",
+   "end": "2027-01-06T20:00:00-05:00",
+   "all_day": false,
+   "description": "Bring a book or check one out of the library to read to yourself for one hour. After that, spend an hour socializing with those around you!",
+   "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talks-lectures",
+   "location": "New York City ( NYC ), New York, NY",
+   "price": {
+    "free": true,
+    "min": 0.0,
+    "text": "Free"
+   },
+   "source": "nyc-club-free-time",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "f4d66d55437134f8",
+   "title": "An Evening with Justin Hancock",
+   "venue": "Books & Books",
+   "kind": "talks",
+   "start": "2027-01-06T19:00:00-05:00",
+   "end": "2027-01-06T20:00:00-05:00",
+   "all_day": false,
+   "description": "Join us for an evening with horticulturist and author Justin Hancock to discuss his latest book, THE NEW COMPLETE GUIDE TO HOUSEPLANTS.",
+   "url": "https://www.eventbrite.com/e/an-evening-with-justin-hancock-tickets-2004676777205",
+   "location": "Books & Books, 265 Aragon Avenue, Coral Gables, FL 33134",
+   "price": {
+    "free": true,
+    "min": 0.0,
+    "text": "Free"
+   },
+   "source": "books-and-books",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "82acbc7e33b93e54",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-06T19:00:00-05:00",
+   "end": "2027-01-06T21:30:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "0005b100ce055045",
+   "title": "Utah Jazz at Brooklyn Nets",
+   "venue": "Brooklyn Nets",
+   "kind": "sports",
+   "start": "2027-01-06T19:30:00-05:00",
+   "end": "2027-01-06T22:30:00-05:00",
+   "all_day": false,
+   "description": "NBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/nets/schedule",
+   "location": "Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-nets",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "nyc"
+  },
+  {
+   "id": "28a1e6074b0a23af",
+   "title": "SoundScape Cinema Series: Hamnet",
+   "venue": "City of Miami Beach Arts Calendar",
+   "kind": "art",
+   "start": "2027-01-06T20:00:00-05:00",
+   "end": "2027-01-06T22:00:00-05:00",
+   "all_day": false,
+   "description": "In 16th-century rural England, William Shakespeare and his wife Agnes are confronted with the death of their only son.\nDirectors – Chloé Zhao\nProduction year – 2025\nRating – PG-13\nRuntime – 125 minutes",
+   "url": "https://events.miamibeachfl.gov/event/hamnet/",
+   "location": "SoundScape Park, 400 17th Street, Miami Beach, FL, 33139, United States",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "miamibeach-arts",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "eb1d87c64ba27411",
+   "title": "ELSINORE",
+   "venue": "O Cinema South Beach",
+   "kind": "film",
+   "start": "2027-01-06T21:15:00-05:00",
+   "end": "2027-01-06T23:45:00-05:00",
+   "all_day": false,
+   "description": "Tickets: https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1054399~09326ce9-bfe7-4111-9b0c-59f6d32b5d7d&",
+   "url": "https://www.o-cinema.org/events/elsinore",
+   "location": "O Cinema South Beach",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "o-cinema",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
+   "city": "miami"
+  },
+  {
+   "id": "5444a53fde24bb5d",
+   "title": "New York Knicks at Golden State Warriors (ESPN)",
+   "venue": "New York Knicks",
+   "kind": "sports",
+   "start": "2027-01-06T22:00:00-05:00",
+   "end": "2027-01-07T01:00:00-05:00",
+   "all_day": false,
+   "description": "National TV: ESPN\n\nNBA Schedules brought to you by Don't Double Book Me.",
+   "url": "https://www.nba.com/knicks/schedule",
+   "location": "Chase Center, 300 16th Street, San Francisco, CA 94158",
+   "price": {
+    "free": null,
+    "min": null,
+    "text": null
+   },
+   "source": "nyc-knicks",
+   "also_listed_by": [],
+   "fetched_at": "2026-12-24T17:35:31+00:00",
    "city": "nyc"
   }
  ]
